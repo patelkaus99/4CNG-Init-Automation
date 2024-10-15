@@ -1,0 +1,179 @@
+{
+  "postcode": "LL11 5EB",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "External",
+      "genderAtBirth": "Female",
+      "title": "Col",
+      "phoneNumber": "07123172789",
+      "dateOfBirth": "30/05/1970",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07188956786",
+      "work": "07109556785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Br",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "21/03/2010"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "6 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Maj Gen",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "13/08/2012"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "3 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Don't know",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Past",
+    "currentMonthlyCost": "130",
+    "currentExcess": "160",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "165",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Extended",
+    "outpatient": "Medium",
+    "excess": "£500"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£100",
+    "outpatient": "Full",
+    "protectedNCD": "Yes",
+    "therapies": "Yes",
+    "travelCover": "European",
+    "mentalHealth": "Yes",
+    "dental": "Yes",
+    "privateGPCover": "No",
+    "excludeApplicant": "Dependant 1, Dependant 2"
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Sole",
+    "payerCompany": "",
+    "payerFirstName": "Will",
+    "payerLastName": "Smith",
+    "payerMiddleNames": "john",
+    "payerDateOfBirth": "27/11/1976",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07109456788",
+    "payerEmailAddress": "will.smith@test.com",
+    "payerPostcode": "NE3 2LL"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Ella Connor",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "Test decline reason"
+  }
+}

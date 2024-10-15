@@ -1,0 +1,18 @@
+[
+  {
+    "regisCompanyName": "TestOrgKP%s",
+    "regisCompanyNumber": "TesOrgKP",
+    "regisFcaReference": "123456",
+    "regisWebsite": "www.testwebsite.com",
+    "regisTitle": "Mr",
+    "regisFirstName": "Test",
+    "regisLastName": "Organisation",
+    "regisEmailAddress": "testorgKP%s@test.com",
+    "regisPhoneNumbers": "07123456789",
+    "regisPostcode": "DY3 4LG",
+    "regisLine1": "12 School Road",
+    "regisLine2": "Himley",
+    "regisCity": "Dudley",
+    "regisCounty": "Staffordshire"
+  }
+]

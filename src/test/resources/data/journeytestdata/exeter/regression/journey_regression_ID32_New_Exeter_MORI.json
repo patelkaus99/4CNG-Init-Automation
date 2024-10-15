@@ -1,0 +1,190 @@
+{
+  "postcode": "LL11 5EB",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Existing Client",
+      "genderAtBirth": "Male",
+      "title": "Rt Rev",
+      "phoneNumber": "07126230789",
+      "dateOfBirth": "03/10/1987",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07166456787",
+      "home": "07123456786",
+      "work": "07149456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "No"
+    }
+  },
+  "partner": {
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Cdr",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "6 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "Yes"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Cdre",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "12/04/2012"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "Yes"
+      },
+      "claimHistory": {
+        "yearsCovered": "3 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "Yes"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Don't know",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Past",
+    "currentMonthlyCost": "150",
+    "currentExcess": "200",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "220",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Guided Option",
+    "outpatient": "Low",
+    "excess": "Nil"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£1000",
+    "outpatient": "£1000",
+    "hospitalList": "Essential",
+    "unlimitedOutpatient": "No Cover",
+    "therapies": "Unlimited",
+    "mentalHealth": "Yes",
+    "protectedNCD": "No",
+    "excludeApplicant": "Dependant 1, Dependant 2"
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Sole",
+    "payerCompany": "",
+    "payerFirstName": "Troy",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "fred",
+    "payerDateOfBirth": "14/02/1974",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07125656788",
+    "payerEmailAddress": "troy.mccoy@test.com",
+    "payerPostcode": "WD17 2QY"
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "David Colbert",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "test decline reason"
+  }
+}

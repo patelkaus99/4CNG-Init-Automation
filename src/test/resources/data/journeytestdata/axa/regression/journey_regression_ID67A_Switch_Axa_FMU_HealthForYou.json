@@ -1,0 +1,193 @@
+{
+  "postcode": "SA1 8AZ",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Existing Client",
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "phoneNumber": "07129606789",
+      "dateOfBirth": "05/02/1977",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123166787",
+      "home": "07120108786",
+      "work": "07122086785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim":  "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Pastor",
+      "occupation": "Other",
+      "dateOfBirth": "11/07/1975"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "5 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "No",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "155",
+    "currentExcess": "2000",
+    "currentInsurerProvider": "WPA",
+    "currentProduct": "Classic",
+    "currentProductVariant": "Classic (Classic)",
+    "currentHospitalList": "WPA Hospital List"
+  },
+  "affordableMonthlyBudget":  "100",
+  "startDate":                "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Guided Option",
+    "outpatient": "Full",
+    "excess": "£5000"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "nil",
+    "outpatient": "Standard",
+    "protectedNCD": "Yes",
+    "therapies": "Yes",
+    "travelCover": "No",
+    "mentalHealth": "Yes",
+    "dental": "Yes",
+    "privateGPCover": "No",
+    "excludeApplicant": ""
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "No",
+    "signatureDateOnApplication": "Past"
+  },
+  "completedApplicationFormFile": ["completed_application_form_test_data_1.pdf","completed_application_form_test_data_2.pdf"],
+  "disclosureNote": {
+    "hadTreatmentInHospitalOrConsultedSpecialist": [
+      {
+        "noteMember": "Partner",
+        "noteIllnessDisability": "1 - test illness/disability - Partner",
+        "noteTreatmentReceived": "1 - test treatment received - Partner",
+        "noteDateOfIllnessBegan": "01/05/2023",
+        "noteDateOfIllnessEnded": "",
+        "notePresentStateOfHealth": "1 - test present state of health - Partner"
+      },
+      {
+        "noteMember": "Primary",
+        "noteIllnessDisability": "1 - test illness/disability - Primary",
+        "noteTreatmentReceived": "1 - test treatment received - Primary",
+        "noteDateOfIllnessBegan": "27/09/2023",
+        "noteDateOfIllnessEnded": "03/01/2024",
+        "notePresentStateOfHealth": "1 - test present state of health - Primary"
+      }
+    ],
+    "haveAnyTreatmentConsultationPlanned": [
+      {
+        "noteMember": "Primary",
+        "noteIllnessDisability": "2 - test illness/disability - Primary",
+        "noteDateOfIllnessBegan": "01/12/2020",
+        "noteDateOfIllnessEnded": "25/11/2022",
+        "notePlannedConsultations": "2 - test planned/pending consultations, tests or treatment - Primary"
+      },
+      {
+        "noteMember": "Partner",
+        "noteIllnessDisability": "2 - test illness/disability - Partner",
+        "noteDateOfIllnessBegan": "14/07/2022",
+        "noteDateOfIllnessEnded": "10/02/2023",
+        "notePlannedConsultations": "2 - test planned/pending consultations, tests or treatment - Partner"
+      }
+    ]
+  },
+  "awaitingTerms": {
+    "underwritingStatus": "Decline",
+    "declineReason" : "Test decline reason",
+    "moreInfoRequired": "",
+    "exclusion": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Joint",
+    "payerCompany": "",
+    "payerFirstName": "Bryce",
+    "payerLastName": "King",
+    "payerMiddleNames": "joa",
+    "payerDateOfBirth": "10/04/1974",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07147056788",
+    "payerEmailAddress": "bryce.king@test.com",
+    "payerPostcode": "BT49 0NG"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Helen Eder",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data_3.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "Test decline reason"
+  }
+}

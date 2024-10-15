@@ -1,0 +1,202 @@
+{
+  "postcode": "BT63 5SF",
+  "country":  "Northern Ireland",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Refer-a-friend",
+      "genderAtBirth": "Male",
+      "title": "Rt Rev",
+      "phoneNumber": "07123632089",
+      "dateOfBirth": "19/04/1972",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07145056917",
+      "home": "07123154786",
+      "work": "07140836785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Sheriff",
+      "occupation": "Other",
+      "dateOfBirth": "11/07/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 3 years"
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Lady",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "26/07/2010"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "8 years",
+        "claimsLast5Years": "2 claims",
+        "dateOfLastClaim": "Within 12 months"
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Moratorium",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Current",
+    "currentMonthlyCost": "110",
+    "currentExcess": "200",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "120",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Extended",
+    "outpatient": "Full",
+    "excess": "Nil"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "No",
+    "outpatient": "None",
+    "hospitalList": "Trust",
+    "dental": "Full",
+    "psychiatric":  "Yes",
+    "protectedNCD": "No",
+    "gpReferredServices": "Full",
+    "sixWeekOption": "No",
+    "excludeApplicant": "Dependant 1"
+  },
+  "avivaPolicyLast12Months": {
+    "hadPolicyPastYear": "No",
+    "policyNumber": "",
+    "memberNumber": ""
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "No",
+    "signatureDateOnApplication": "Current"
+  },
+  "completedApplicationFormFile": ["completed_application_form_test_data_1.pdf", "completed_application_form_test_data_2.pdf"],
+  "disclosureNote": {
+    "symptomsConsultationsTestsTreatments": [
+    ],
+    "treatmentsRelateToCancer": [
+    ],
+    "treatmentsRelateToHeartConditions": [
+    ]
+  },
+  "awaitingTerms": {
+    "underwritingStatus": "Accept",
+    "declineReason" : "",
+    "moreInfoRequired": "",
+    "exclusion": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Sole",
+    "payerCompany": "",
+    "payerFirstName": "Josh",
+    "payerLastName": "King",
+    "payerMiddleNames": "jo",
+    "payerDateOfBirth": "15/09/1977",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07120926784",
+    "payerEmailAddress": "josh.king@test.com",
+    "payerPostcode": "NP10 0AA"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "David Jordan",
+    "accountNumber": "29823529",
+    "sortCode": "902127"
+  },
+  "pmcFile": ["pmc_test_data.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

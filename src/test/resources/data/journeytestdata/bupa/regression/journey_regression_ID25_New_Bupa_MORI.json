@@ -1,0 +1,133 @@
+{
+  "postcode": "BT49 0NG",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Male",
+      "title": "Sir",
+      "phoneNumber": "07123456000",
+      "dateOfBirth": "20/04/1982",
+      "occupation": "Dentist"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Judge",
+      "firstName": "Nancy",
+      "middleName": "jane",
+      "lastName": "Brenda",
+      "emailAddress": "nancy.brenda@test.com",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/09/1978"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "220",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList":"Extended",
+    "outpatient": "Full",
+    "excess":"£5000"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£2000",
+    "outpatient": "£750",
+    "hospitalList": "Extended",
+    "dental": "Dental 20",
+    "cancer": "Full",
+    "guidedCare": "No",
+    "excludeApplicant": ""
+  },
+  "gmcDmcNumber": "1234567",
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerFirstName": "Mark",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "fred",
+    "payerDateOfBirth": "10/06/1980",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "mark.mccoy@test.com",
+    "payerPostcode": "NE3 2LL"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Robert Holland",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "thirdPartyPayerFormZip": ["third_party_payer_test_form.zip","third_party_payer_test_form_2.zip"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

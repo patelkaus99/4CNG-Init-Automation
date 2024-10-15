@@ -1,0 +1,193 @@
+{
+  "postcode": "CF83 1PU",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Male",
+      "title": "Sir",
+      "phoneNumber": "07129146789",
+      "dateOfBirth": "03/10/1987",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "",
+      "home": "",
+      "work": "",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "5 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Miss",
+      "occupation": "Doctor - Retired",
+      "dateOfBirth": "02/09/1979"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Cdr",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Dr",
+        "child": "No",
+        "occupation": "Student (Full Time)",
+        "dateOfBirth": "19/08/1996"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Moratorium",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "120",
+    "currentExcess": "2000",
+    "currentInsurerProvider": "Freedom",
+    "currentProduct": "Freedom Elite",
+    "currentProductVariant": "Freedom Elite (full out-patient)",
+    "currentHospitalList": "Freedom Elite"
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+  },
+  "editQuote": {
+  },
+  "disclosureNote": {
+    "hadTreatmentInHospitalOrConsultedSpecialist": [
+    ],
+    "haveAnyTreatmentConsultationPlanned": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Xavier Mcclain",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data.jpg"]
+}

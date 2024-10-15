@@ -1,0 +1,160 @@
+{
+  "postcode": "LL65 2TT",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "External",
+      "genderAtBirth": "Male",
+      "title": "Dr",
+      "phoneNumber": "07123456709",
+      "dateOfBirth": "17/04/1968",
+      "occupation": "Doctor - Retired"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456788",
+      "home": "07123456787",
+      "work": "07123456786",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test note 1",
+      "medicalNotes": "test note 1"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "occupation": "Medical Practitioner - surgeon",
+      "dateOfBirth": "11/11/1972"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "125",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle":"",
+    "underwritingType":"",
+    "hospitalList": "Extended",
+    "outpatient":"Low",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle":"",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£500",
+    "outpatient": "None",
+    "protectedNCD": "No",
+    "therapies": "Yes",
+    "travelCover": "Worldwide",
+    "mentalHealth": "Yes",
+    "dental": "Yes",
+    "extendedCover": "Yes",
+    "guidedOption": "Yes",
+    "excludeApplicant": "Primary"
+  },
+  "disclosureNote": {
+    "hadConsultedWithSpecialist": [
+      {
+        "noteMember": "Partner",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Partner",
+        "noteDateOfIllnessBegan": "05/11/2022",
+        "noteDateOfIllnessEnded": "12/06/2023",
+        "notePresentStateOfHealth": "1 - test present state - Partner"
+      }
+    ],
+    "hadSeenMedicalPractitioner": [
+      {
+        "noteMember": "Partner",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Partner",
+        "noteDateOfIllnessBegan": "03/03/2023",
+        "noteDateOfIllnessEnded": "01/06/2023",
+        "notePresentStateOfHealth": "2 - test present state - Partner"
+      }
+    ],
+    "hadAnyMedicalConditionOrHealthProblem": [
+      {
+        "noteMember": "Partner",
+        "noteIllnessTreatmentReceived": "3 - test illness treatment - Partner",
+        "noteDateOfIllnessBegan": "03/06/2023",
+        "noteDateOfIllnessEnded": "05/07/2023",
+        "notePresentStateOfHealth": "3 - test present state - Partner"
+      }
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Sole",
+    "payerCompany": "",
+    "payerFirstName": "Andy",
+    "payerLastName": "Murray",
+    "payerMiddleNames": "joa",
+    "payerDateOfBirth": "10/12/1978",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "andy.murray@test.com",
+    "payerPostcode": "FK2 9PT"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Tommy Joanie",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "Test decline reason"
+  }
+}

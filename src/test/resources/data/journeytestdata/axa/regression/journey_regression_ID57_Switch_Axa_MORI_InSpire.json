@@ -1,0 +1,254 @@
+{
+  "postcode": "KA12 8LW",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Existing Client",
+      "genderAtBirth": "Male",
+      "title": "Earl",
+      "phoneNumber": "07123142789",
+      "dateOfBirth": "09/06/1980",
+      "occupation": "Dentist"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07859309821",
+      "home": "07859323821",
+      "work": "07813579409",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 4 years"
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Rev",
+      "occupation": "Dental Assistant",
+      "dateOfBirth": "11/11/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "2 claims",
+      "dateOfLastClaim": "Within 5 years"
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Earl",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "19/08/2007"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "6 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Cdr",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "28/07/2014"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "3 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Moratorium",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Current",
+    "currentMonthlyCost": "110",
+    "currentExcess": "100",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "185",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType":"",
+    "hospitalList": "Extended",
+    "outpatient":"Medium",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£500",
+    "outpatient": "Standard",
+    "protectedNCD": "No",
+    "therapies": "Yes",
+    "travelCover": "Worldwide",
+    "mentalHealth": "Yes",
+    "dental": "No",
+    "excludeApplicant": "Partner"
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "Yes",
+    "signatureDateOnApplication": ""
+  },
+  "completedApplicationFormFile": [],
+  "disclosureNote": {
+    "hadTreatmentInHospitalOrConsultedSpecialist": [
+      {
+        "noteMember": "Primary",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Primary",
+        "noteDateOfIllnessBegan": "09/12/2022",
+        "notePresentStateOfHealth": "1 - test present state - Primary"
+      },
+      {
+        "noteMember": "Dependant 2",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Dependant 2",
+        "noteDateOfIllnessBegan": "03/03/2023",
+        "notePresentStateOfHealth": "1 - test present state - Dependant 2"
+      },
+      {
+        "noteMember": "Dependant 1",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Dependant 1",
+        "noteDateOfIllnessBegan": "25/02/2023",
+        "notePresentStateOfHealth": "1 - test present state - Dependant 1"
+      }
+    ],
+    "haveAnyTreatmentConsultationPlanned": [
+      {
+        "noteMember": "Primary",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Primary",
+        "noteDateOfIllnessBegan": "03/03/2023",
+        "notePresentStateOfHealth": "2 - test present state - Primary"
+      },
+      {
+        "noteMember": "Dependant 2",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Dependant 2",
+        "noteDateOfIllnessBegan": "28/11/2022",
+        "notePresentStateOfHealth": "2 - test present state - Dependant 2"
+      }
+    ]
+  },
+  "awaitingTerms": {
+    "underwritingStatus": "Accept with exclusions",
+    "declineReason" : "",
+    "moreInfoRequired": "",
+    "exclusion": "test exclusions"
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Test company",
+    "payerFirstName": "Will",
+    "payerLastName": "Harris",
+    "payerMiddleNames": "jame",
+    "payerDateOfBirth": "17/09/1972",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07127556788",
+    "payerEmailAddress": "will.harris@test.com",
+    "payerPostcode": "BT49 0NG"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Tommy Joanie",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data.jpg","pmc_test_data_3.jpg"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

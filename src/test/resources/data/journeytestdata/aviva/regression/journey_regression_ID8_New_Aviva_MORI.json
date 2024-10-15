@@ -1,0 +1,164 @@
+{
+  "postcode": "BB9 8TG",
+  "country":  "Wales",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Judge",
+      "phoneNumber": "07123456789",
+      "dateOfBirth": "20/05/1975",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/11/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Miss",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "15/07/2012"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "Yes"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "150",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Reduced",
+    "outpatient": "Zero",
+    "excess": "Nil"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£200",
+    "outpatient": "£1000",
+    "hospitalList": "Trust",
+    "dental": "Full",
+    "psychiatric":  "No",
+    "protectedNCD": "No",
+    "gpReferredServices": "Full",
+    "sixWeekOption": "No",
+    "excludeApplicant": ""
+  },
+  "avivaPolicyLast12Months": {
+    "hadPolicyPastYear": "No",
+    "policyNumber": "",
+    "memberNumber": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Nathalie Albaz",
+    "accountNumber": "29823529",
+    "sortCode": "902127"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "Test decline reason"
+  }
+}

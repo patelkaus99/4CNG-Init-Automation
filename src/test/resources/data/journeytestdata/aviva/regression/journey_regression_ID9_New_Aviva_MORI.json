@@ -1,0 +1,220 @@
+{
+  "postcode": "KA6 6DJ",
+  "country":  "Scotland",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Br",
+      "phoneNumber": "07123456789",
+      "dateOfBirth": "20/05/1975",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/11/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Br",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "25/02/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "Yes"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Miss",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "15/07/2012"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Col",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "01/06/2015"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "200",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Guided Option",
+    "outpatient": "Medium",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£500",
+    "outpatient": "Full",
+    "hospitalList": "Expert Select",
+    "dental": "None",
+    "psychiatric":  "Yes",
+    "protectedNCD": "Yes",
+    "gpReferredServices": "None",
+    "sixWeekOption": "Yes",
+    "excludeApplicant": "Dependant 1"
+  },
+  "avivaPolicyLast12Months": {
+    "hadPolicyPastYear": "Yes",
+    "policyNumber": "123456",
+    "memberNumber": "2"
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Joint",
+    "payerCompany": "",
+    "payerFirstName": "Tom",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "joa",
+    "payerDateOfBirth": "10/06/1980",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "tom.mccoy@test.com",
+    "payerPostcode": "NP7 6AE"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Rachelle Lewis",
+    "accountNumber": "29823529",
+    "sortCode": "902127"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

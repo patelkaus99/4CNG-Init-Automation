@@ -1,0 +1,361 @@
+{
+  "postcode": "FK2 9PT",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "External",
+      "genderAtBirth": "Female",
+      "title": "Sheriff",
+      "phoneNumber": "07123456000",
+      "dateOfBirth": "14/08/1983",
+      "occupation": "Medical Practitioner - surgeon"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Earl",
+      "firstName": "Thomas",
+      "middleName": "john",
+      "lastName": "Stanley",
+      "emailAddress": "thomas.stanley@test.com",
+      "occupation": "Doctor",
+      "dateOfBirth": "18/06/1980"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Hon",
+        "firstName": "Chris",
+        "middleName": "tony",
+        "lastName": "Stanley",
+        "emailAddress": "",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "Yes"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Miss",
+        "firstName": "Vicky",
+        "middleName": "fiona",
+        "lastName": "Lee",
+        "emailAddress": "",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "01/07/2010"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Cdr",
+        "firstName": "Oliver",
+        "middleName": "tony",
+        "lastName": "Lee",
+        "emailAddress": "",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "30/09/2015"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "160",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList":"Guided Option",
+    "outpatient": "Low",
+    "excess":"Nil"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£250",
+    "outpatient": "Limited",
+    "hospitalList": "Essential",
+    "dental": "Dental 20",
+    "cancer": "Full",
+    "guidedCare": "No",
+    "excludeApplicant": "Primary"
+  },
+  "gmcDmcNumber": "1234567",
+  "disclosureNote": {
+    "heartConditions": [
+      {
+        "noteMember": "Dependant 2",
+        "noteMedicalProblem": "1 - test medical problem - Dependant 2",
+        "noteDateOfSymptomsBegan": "05/11/2020",
+        "noteDateOfSymptomsEnded": "30/12/2021",
+        "noteTreatment": "1 - test treatment - Dependant 2",
+        "noteCurrentStateOfCondition": "Controlled",
+        "noteNumberOfConsults": "3"
+      }
+    ],
+    "glandularDisorders": [
+      {
+        "noteMember": "Dependant 3",
+        "noteMedicalProblem": "2 - test medical problem - Dependant 3",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "15/06/2023",
+        "noteTreatment": "2 - test treatment - Dependant 3",
+        "noteCurrentStateOfCondition": "Fully recovered",
+        "noteNumberOfConsults": "2"
+      },
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "2 - test medical problem",
+        "noteDateOfSymptomsBegan": "05/11/2020",
+        "noteDateOfSymptomsEnded": "30/12/2021",
+        "noteTreatment": "2 - test treatment",
+        "noteCurrentStateOfCondition": "Ongoing",
+        "noteNumberOfConsults": "3"
+      }
+    ],
+    "breathingOrRespiratoryDisorders": [
+      {
+        "noteMember": "Dependant 1",
+        "noteMedicalProblem": "3 - test medical problem  - Dependant 1",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "30/05/2023",
+        "noteTreatment": "3 - test treatment - Dependant 1",
+        "noteCurrentStateOfCondition": "Likely to recur",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "earsNoseThroatOrEye": [
+    ],
+    "stomachIntestinesLiverGallbladder": [
+    ],
+    "cancerTumours": [
+      {
+        "noteMember": "Dependant 2",
+        "noteMedicalProblem": "6 - test medical problem - Dependant 2",
+        "noteDateOfSymptomsBegan": "13/12/2020",
+        "noteDateOfSymptomsEnded": "20/12/2022",
+        "noteTreatment": "6 - test treatment - Dependant 2",
+        "noteCurrentStateOfCondition": "Fully recovered",
+        "noteNumberOfConsults": "1"
+      },
+      {
+        "noteMember": "Dependant 1",
+        "noteMedicalProblem": "6 - test medical problem - Dependant 1",
+        "noteDateOfSymptomsBegan": "25/07/2021",
+        "noteDateOfSymptomsEnded": "30/09/2023",
+        "noteTreatment": "6 - test treatment - Dependant 1",
+        "noteCurrentStateOfCondition": "Controlled",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "skinProblems": [
+    ],
+    "brainOrNervousSystemDisorders": [
+    ],
+    "muscleOrSkeletalProblems": [
+    ],
+    "urinaryProblems": [
+    ],
+    "bloodDisorders": [
+    ],
+    "reproductiveSystem": [
+    ],
+    "dentalProblems": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "13 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "17/01/2021",
+        "noteDateOfSymptomsEnded": "30/12/2021",
+        "noteTreatment": "13 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Recurrent",
+        "noteNumberOfConsults": "3"
+      },
+      {
+        "noteMember": "Dependant 2",
+        "noteMedicalProblem": "13 - test medical problem - Dependant 2",
+        "noteDateOfSymptomsBegan": "27/11/2021",
+        "noteDateOfSymptomsEnded": "20/12/2022",
+        "noteTreatment": "13 - test treatment - Dependant 2",
+        "noteCurrentStateOfCondition": "Ongoing",
+        "noteNumberOfConsults": "1"
+      },
+      {
+        "noteMember": "Dependant 3",
+        "noteMedicalProblem": "13 - test medical problem - Dependant 3",
+        "noteDateOfSymptomsBegan": "22/06/2022",
+        "noteDateOfSymptomsEnded": "30/04/2023",
+        "noteTreatment": "13 - test treatment - Dependant 3",
+        "noteCurrentStateOfCondition": "Fully recovered",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "allergies": [
+    ],
+    "psychologicalDisorders": [
+    ],
+    "undiagnosedSymptoms": [
+    ],
+    "takingAnyMedicines": [
+    ],
+    "beCoveredHealthProblems": [
+      {
+        "noteMember": "Dependant 1",
+        "noteMedicalProblem": "18 - test medical problem - Dependant 1",
+        "noteDateOfSymptomsBegan": "10/09/2022",
+        "noteDateOfSymptomsEnded": "30/09/2023",
+        "noteTreatment": "18 - test treatment - Dependant 1",
+        "noteCurrentStateOfCondition": "18 - test current state condition - Dependant 1",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "historyOfJointReplacementsHeartConditionsStrokes": [
+    ],
+    "otherHealthProblemsNotBeenPrompted": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerFirstName": "Jame",
+    "payerLastName": "Murray",
+    "payerMiddleNames": "fred",
+    "payerDateOfBirth": "24/05/1973",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "jame.murray@test.com",
+    "payerPostcode": "WD17 2QY"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Suzanne Clark",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "thirdPartyPayerFormZip": ["third_party_payer_test_form.zip","third_party_payer_test_form_2.zip"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

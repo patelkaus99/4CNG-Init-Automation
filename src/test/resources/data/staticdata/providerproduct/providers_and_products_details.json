@@ -1,0 +1,58 @@
+[
+  {
+    "fullProviderAndProductName": "Aviva - Healthier Solutions",
+    "providerName": "Aviva",
+    "productFullName": "Healthier Solutions",
+    "productShortName": "Healthier Solutions",
+    "providerAPI": "AVIVA",
+    "productAPI": "HEALTHIERSOLUTIONS"
+  },
+  {
+    "fullProviderAndProductName": "Bupa - Bupa By You",
+    "providerName": "Bupa",
+    "productFullName": "Bupa By You",
+    "productShortName": "Bupa By You",
+    "providerAPI": "BUPA",
+    "productAPI": "BUPABYYOU"
+  },
+  {
+    "fullProviderAndProductName": "AXA Health - Personal Health",
+    "providerName": "AXA Health",
+    "productFullName": "Personal Health",
+    "productShortName": "Personal Health",
+    "providerAPI": "AXA",
+    "productAPI": "PERSONALHEALTH"
+  },
+  {
+    "fullProviderAndProductName": "AXA Health - inSpire",
+    "providerName": "AXA Health",
+    "productFullName": "inSpire",
+    "productShortName": "inSpire",
+    "providerAPI": "AXA",
+    "productAPI": "INSPIRE"
+  },
+  {
+    "fullProviderAndProductName": "AXA Health - health-on-line - Health for You",
+    "providerName": "AXA Health",
+    "productFullName": "health-on-line - Health for You",
+    "productShortName": "Health For You",
+    "providerAPI": "AXA",
+    "productAPI": "HEALTHFORYOU"
+  },
+  {
+    "fullProviderAndProductName": "The Exeter - Health+",
+    "providerName": "The Exeter",
+    "productFullName": "Health+",
+    "productShortName": "Health+",
+    "providerAPI": "EXETER",
+    "productAPI": "HEALTHPLUS"
+  },
+  {
+    "fullProviderAndProductName": "VitalityHealth - Personal Health Care",
+    "providerName": "VitalityHealth",
+    "productFullName": "Personal Health Care",
+    "productShortName": "Personal Health Care",
+    "providerAPI": "VITALITYHEALTH",
+    "productAPI": "PERSONALHEALTHCARE"
+  }
+]

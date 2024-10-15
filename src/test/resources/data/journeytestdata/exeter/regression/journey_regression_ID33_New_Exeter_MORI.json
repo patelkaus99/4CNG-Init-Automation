@@ -1,0 +1,110 @@
+{
+  "postcode": "NP44 1QR",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "phoneNumber": "07147856789",
+      "dateOfBirth": "03/10/1987",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07107426787",
+      "home": "07156256786",
+      "work": "07123411785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes"
+    }
+  },
+  "partner": {
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "220",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Reduced",
+    "outpatient": "Medium",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£250",
+    "outpatient": "Full",
+    "hospitalList": "Essential",
+    "unlimitedOutpatient": "Unlimited",
+    "therapies": "£500",
+    "mentalHealth": "Yes",
+    "protectedNCD": "Yes",
+    "excludeApplicant": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Nash tech VN",
+    "payerFirstName": "John",
+    "payerLastName": "Smith",
+    "payerMiddleNames": "joe",
+    "payerDateOfBirth": "21/07/1975",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123422345",
+    "payerEmailAddress": "john.smith@test.com",
+    "payerPostcode": "WD17 2QY"
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "Arin Michaela",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

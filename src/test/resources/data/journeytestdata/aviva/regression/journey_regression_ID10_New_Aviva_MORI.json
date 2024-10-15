@@ -1,0 +1,151 @@
+{
+  "postcode": "BT38 8YB",
+  "country":  "Northern Ireland",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Judge",
+      "phoneNumber": "07123310789",
+      "dateOfBirth": "23/07/1972",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07122700787",
+      "home": "07147456786",
+      "work": "07123080785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/11/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "5 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+    "underwritingType": "Don't know",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Past",
+    "currentMonthlyCost": "150",
+    "currentExcess": "200",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "150",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Standard",
+    "outpatient": "Full",
+    "excess": "£1000"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£200",
+    "outpatient": "£1000",
+    "hospitalList": "Extended",
+    "dental": "Full",
+    "psychiatric":  "No",
+    "protectedNCD": "Yes",
+    "gpReferredServices": "None",
+    "sixWeekOption": "No",
+    "excludeApplicant": ""
+  },
+  "avivaPolicyLast12Months": {
+    "hadPolicyPastYear": "No",
+    "policyNumber": "",
+    "memberNumber": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Test company",
+    "payerFirstName": "Luke",
+    "payerLastName": "King",
+    "payerMiddleNames": "john",
+    "payerDateOfBirth": "18/09/1979",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123161788",
+    "payerEmailAddress": "luke.king@test.com",
+    "payerPostcode": "RG30 4UY"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Amanda Dudley",
+    "accountNumber": "29823529",
+    "sortCode": "902127"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "Test decline reason"
+  }
+}

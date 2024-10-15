@@ -1,0 +1,403 @@
+{
+  "postcode": "BT49 0NG",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Mrs",
+      "phoneNumber": "07109556789",
+      "dateOfBirth": "03/10/1987",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "Yes",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "2 claims",
+      "dateOfLastClaim": "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes",
+      "diabetes": "Yes",
+      "diabetesNote": "2.1 Primary - diabetes note",
+      "tumourOrCancer": "Yes",
+      "tumourOrCancerNote": "2.2 Primary - tumour or cancer note",
+      "heartProblem": "Yes",
+      "heartProblemNote": "2.3 Primary - heart problem note",
+      "strokeOrTIA": "Yes",
+      "strokeOrTIANote": "2.4 Primary - stroke or TIA note",
+      "circulationProblems": "Yes",
+      "circulationProblemsNote": "2.5 Primary - circulation problems note",
+      "surgeryBoneOrJoint": "Yes",
+      "surgeryBoneOrJointNote": "2.6 Primary - surgery bone or joint note",
+      "hivHepatitisBOrC": "Yes",
+      "hivHepatitisBOrCNote": "2.7 Primary - HIV, hepatitis B or C note",
+      "multipleSclerosisOrEpilepsy": "Yes",
+      "multipleSclerosisOrEpilepsyNote": "2.8 Primary - multiple sclerosis or epilepsy note",
+      "stomachIntestineLiverGallBladderOrBowel": "Yes",
+      "stomachIntestineLiverGallBladderOrBowelNote": "2.9 Primary - stomach, intestine, liver, gall bladder or bowel note",
+      "likeMentalHealthCover1": "Yes",
+      "anxietyDepressionStress1": "Yes",
+      "anxietyDepressionStress1Note": "2.10.1 Primary - anxiety, depression, stress note",
+      "migraines": "Yes",
+      "migrainesNote": "3.1 Primary - migraines note",
+      "nervePainMuscleBoneOrJoint": "Yes",
+      "nervePainMuscleBoneOrJointNote": "3.2 Primary - nerve pain, muscle bone or joint note",
+      "highBloodPressure": "Yes",
+      "highBloodPressureNote": "3.3 Primary - high blood pressure note",
+      "kidneyBladderOrUrinary": "Yes",
+      "kidneyBladderOrUrinaryNote": "3.4 Primary - kidney bladder or urinary note",
+      "asthmaBronchitisOrRespiratoryProblems": "Yes",
+      "asthmaBronchitisOrRespiratoryProblemsNote": "3.5 Primary - asthma, bronchitis or respiratory problems note",
+      "skinDisease": "Yes",
+      "skinDiseaseNote": "3.6 Primary - skin disease note",
+      "eyesEarsNoseThroat": "Yes",
+      "eyesEarsNoseThroatNote": "3.7 Primary - eyes, ears, nose, throat note",
+      "hormonalProblems": "Yes",
+      "hormonalProblemsNote": "3.8 Primary - hormonal problems note",
+      "bloodDisorders": "Yes",
+      "bloodDisordersNote": "3.9 Primary - blood disorders note",
+      "hernia": "Yes",
+      "herniaNote": "3.10 Primary - hernia note",
+      "prostateConditionsOrGynaecologicalDisorder": "No",
+      "prostateConditionsOrGynaecologicalDisorderNote": "3.11.1 Primary - prostate conditions/gynaecological disorder note",
+      "likeMentalHealthCover2": "Yes",
+      "anxietyDepressionStress2": "Yes",
+      "anxietyDepressionStress2Note": "3.12.1 Primary - anxiety, depression, stress note",
+      "anyMedicalConditionsReceiveTreatment": "Yes",
+      "anyMedicalConditionsReceiveTreatmentNote": "4 Primary - medical conditions receive treatment note",
+      "beAdvisedToTakeMedicine": "Yes",
+      "beAdvisedToTakeMedicineNote": "5 Primary - advised to take medicine note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Col",
+      "occupation": "Dental Hygienist",
+      "dateOfBirth": "15/09/1989"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes",
+      "diabetes": "No",
+      "diabetesNote":"diabetes note for the question",
+      "tumourOrCancer": "No",
+      "heartProblem": "No",
+      "strokeOrTIA": "No",
+      "circulationProblems": "No",
+      "surgeryBoneOrJoint": "No",
+      "hivHepatitisBOrC": "No",
+      "multipleSclerosisOrEpilepsy": "No",
+      "stomachIntestineLiverGallBladderOrBowel": "No",
+      "likeMentalHealthCover1": "No",
+      "migraines": "No",
+      "nervePainMuscleBoneOrJoint": "No",
+      "highBloodPressure": "No",
+      "kidneyBladderOrUrinary": "No",
+      "asthmaBronchitisOrRespiratoryProblems": "No",
+      "skinDisease": "No",
+      "eyesEarsNoseThroat": "No",
+      "hormonalProblems": "No",
+      "bloodDisorders": "No",
+      "hernia": "No",
+      "prostateConditionsOrGynaecologicalDisorder": "No",
+      "likeMentalHealthCover2": "No",
+      "anyMedicalConditionsReceiveTreatment": "No",
+      "beAdvisedToTakeMedicine": "No"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Cdre",
+        "child": "No",
+        "occupation": "Other",
+        "dateOfBirth": "11/06/2004"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "Yes"
+      },
+      "claimHistory": {
+        "yearsCovered": "6 years",
+        "claimsLast5Years": "1 claim",
+        "dateOfLastClaim": "Within 12 months"
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "diabetes": "No",
+        "tumourOrCancer": "No",
+        "heartProblem": "No",
+        "strokeOrTIA": "No",
+        "circulationProblems": "No",
+        "surgeryBoneOrJoint": "No",
+        "hivHepatitisBOrC": "No",
+        "multipleSclerosisOrEpilepsy": "No",
+        "stomachIntestineLiverGallBladderOrBowel": "No",
+        "likeMentalHealthCover1": "No",
+        "migraines": "No",
+        "nervePainMuscleBoneOrJoint": "No",
+        "highBloodPressure": "No",
+        "kidneyBladderOrUrinary": "No",
+        "asthmaBronchitisOrRespiratoryProblems": "No",
+        "skinDisease": "No",
+        "eyesEarsNoseThroat": "No",
+        "hormonalProblems": "No",
+        "bloodDisorders": "No",
+        "hernia": "No",
+        "prostateConditionsOrGynaecologicalDisorder": "No",
+        "likeMentalHealthCover2": "No",
+        "anyMedicalConditionsReceiveTreatment": "No",
+        "beAdvisedToTakeMedicine": "No"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Miss",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2011"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "diabetes": "Yes",
+        "diabetesNote": "test diabetes note",
+        "tumourOrCancer": "No",
+        "heartProblem": "No",
+        "strokeOrTIA": "No",
+        "circulationProblems": "No",
+        "surgeryBoneOrJoint": "No",
+        "hivHepatitisBOrC": "No",
+        "multipleSclerosisOrEpilepsy": "No",
+        "stomachIntestineLiverGallBladderOrBowel": "No",
+        "likeMentalHealthCover1": "No",
+        "migraines": "No",
+        "nervePainMuscleBoneOrJoint": "No",
+        "highBloodPressure": "No",
+        "kidneyBladderOrUrinary": "No",
+        "asthmaBronchitisOrRespiratoryProblems": "No",
+        "skinDisease": "No",
+        "eyesEarsNoseThroat": "No",
+        "hormonalProblems": "No",
+        "bloodDisorders": "No",
+        "hernia": "No",
+        "prostateConditionsOrGynaecologicalDisorder": "No",
+        "likeMentalHealthCover2": "No",
+        "anyMedicalConditionsReceiveTreatment": "No",
+        "beAdvisedToTakeMedicine": "No"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Dame",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2014"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "3 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "diabetes": "No",
+        "tumourOrCancer": "No",
+        "heartProblem": "No",
+        "strokeOrTIA": "No",
+        "circulationProblems": "No",
+        "surgeryBoneOrJoint": "No",
+        "hivHepatitisBOrC": "No",
+        "multipleSclerosisOrEpilepsy": "No",
+        "stomachIntestineLiverGallBladderOrBowel": "No",
+        "likeMentalHealthCover1": "No",
+        "migraines": "No",
+        "nervePainMuscleBoneOrJoint": "No",
+        "highBloodPressure": "No",
+        "kidneyBladderOrUrinary": "No",
+        "asthmaBronchitisOrRespiratoryProblems": "No",
+        "skinDisease": "No",
+        "eyesEarsNoseThroat": "No",
+        "hormonalProblems": "No",
+        "bloodDisorders": "No",
+        "hernia": "No",
+        "prostateConditionsOrGynaecologicalDisorder": "No",
+        "likeMentalHealthCover2": "No",
+        "anyMedicalConditionsReceiveTreatment": "No",
+        "beAdvisedToTakeMedicine": "No"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Don't know",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Past",
+    "currentMonthlyCost": "180",
+    "currentExcess": "1000",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "190",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Standard",
+    "outpatient": "Full",
+    "excess": "£3000"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£3000",
+    "outpatient": "£500",
+    "hospitalList": "Standard",
+    "unlimitedOutpatient": "No Cover",
+    "therapies": "None",
+    "mentalHealth": "Yes",
+    "protectedNCD": "No",
+    "excludeApplicant": "Primary"
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Nash tech VN",
+    "payerFirstName": "Kevin",
+    "payerLastName": "Henry",
+    "payerMiddleNames": "jame",
+    "payerDateOfBirth": "11/05/1987",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "kevin.h@test.com",
+    "payerPostcode": "BT49 0NG"
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "Natalee Josh",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

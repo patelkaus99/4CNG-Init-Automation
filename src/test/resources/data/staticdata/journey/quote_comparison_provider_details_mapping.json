@@ -1,0 +1,279 @@
+{
+  "aviva": {
+    "hospitalListScotlandNorthernIreland": {
+      "reduced": "Signature",
+      "guided option": "Expert Select",
+      "standard": "Key",
+      "extended": "Extended"
+    },
+    "hospitalList": {
+      "reduced": "Trust",
+      "guided option": "Expert Select",
+      "standard": "Key",
+      "extended": "Extended"
+    },
+    "outpatient": {
+      "zero": "None",
+      "low": "£500",
+      "medium": "£1000",
+      "full": "Full"
+    },
+    "excessWhenOutpatientIsZero": {
+      "Nil": "No",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£200",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£3000",
+      "£5000": "£5000"
+    },
+    "excessWhenOutpatientIsLow": {
+      "Nil": "No",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£200",
+      "£500": "£200",
+      "£1000": "£200",
+      "£3000": "£200",
+      "£5000": "£200"
+    },
+    "excessWhenOutpatientIsMedium": {
+      "Nil": "No",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£200",
+      "£500": "£500",
+      "£1000": "£500",
+      "£3000": "£500",
+      "£5000": "£500"
+    },
+    "excessWhenOutpatientIsFull": {
+      "Nil": "No",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£200",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£3000",
+      "£5000": "£5000"
+    }
+  },
+  "axa": {
+    "hospitalList": {
+      "reduced": "Fixed List",
+      "guided option": "Fixed List",
+      "standard": "Fixed List",
+      "extended": "Fixed List"
+    },
+    "outpatient": {
+      "zero": "None",
+      "low": "Standard",
+      "medium": "Standard",
+      "full": "Full"
+    },
+    "excessWhenOutpatientIsZero": {
+      "Nil": "Nil",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£2500",
+      "£5000": "£5000"
+    },
+    "excessWhenOutpatientIsLow": {
+      "Nil": "Nil",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£500",
+      "£3000": "£500",
+      "£5000": "£500"
+    },
+    "excessWhenOutpatientIsMedium": {
+      "Nil": "Nil",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£500",
+      "£3000": "£500",
+      "£5000": "£500"
+    },
+    "excessWhenOutpatientIsFull": {
+      "Nil": "Nil",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£2500",
+      "£5000": "£5000"
+    }
+  },
+  "bupa": {
+    "hospitalList": {
+      "reduced": "Essential",
+      "guided option": "Extended & Central London with Guided Care",
+      "standard": "Extended",
+      "extended": "Extended & Central London"
+    },
+    "outpatient": {
+      "zero": "Limited",
+      "low": "£500",
+      "medium": "£1000",
+      "full": "Full"
+    },
+    "excessWhenOutpatientIsZero": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£2000",
+      "£5000": "£2000"
+    },
+    "excessWhenOutpatientIsLow": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£2000",
+      "£5000": "£2000"
+    },
+    "excessWhenOutpatientIsMedium": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£2000",
+      "£5000": "£2000"
+    },
+    "excessWhenOutpatientIsFull": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£200",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£2000",
+      "£5000": "£2000"
+    }
+  },
+  "exeter": {
+    "hospitalList": {
+      "reduced": "Essential",
+      "guided option": "Guided Specialist",
+      "standard": "Standard",
+      "extended": "Extended"
+    },
+    "outpatient": {
+      "zero": "None",
+      "low": "£500",
+      "medium": "£1000",
+      "full": "Full"
+    },
+    "excessWhenOutpatientIsZero": {
+      "Nil": "None",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£3000",
+      "£5000": "£5000"
+    },
+    "excessWhenOutpatientIsLow": {
+      "Nil": "None",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£3000",
+      "£5000": "£5000"
+    },
+    "excessWhenOutpatientIsMedium": {
+      "Nil": "None",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£3000",
+      "£5000": "£5000"
+    },
+    "excessWhenOutpatientIsFull": {
+      "Nil": "None",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£3000",
+      "£5000": "£5000"
+    }
+  },
+
+  "vitality": {
+    "hospitalList": {
+      "reduced": "Countrywide",
+      "guided option": "Consultant Select",
+      "standard": "Countrywide",
+      "extended": "London Care"
+    },
+    "outpatient": {
+      "zero": "None",
+      "low": "£500",
+      "medium": "£1000",
+      "full": "Full Cover"
+    },
+    "excessWhenOutpatientIsZero": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£1000",
+      "£5000": "£1000"
+    },
+    "excessWhenOutpatientIsLow": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£1000",
+      "£5000": "£1000"
+    },
+    "excessWhenOutpatientIsMedium": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£1000",
+      "£5000": "£1000"
+    },
+    "excessWhenOutpatientIsFull": {
+      "Nil": "£0",
+      "£100": "£100",
+      "£200": "£250",
+      "£250": "£250",
+      "£500": "£500",
+      "£1000": "£1000",
+      "£3000": "£1000",
+      "£5000": "£1000"
+    }
+  }
+}

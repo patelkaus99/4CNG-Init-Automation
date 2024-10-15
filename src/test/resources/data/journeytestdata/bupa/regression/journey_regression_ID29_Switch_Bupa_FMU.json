@@ -1,0 +1,187 @@
+{
+  "postcode": "NP10 0AA",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Dame",
+      "phoneNumber": "07123458359",
+      "dateOfBirth": "07/09/1988",
+      "occupation": "Medical Practitioner - surgeon"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07176556787",
+      "home": "07101156786",
+      "work": "07146956785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/11/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "2 claims",
+      "dateOfLastClaim": "Within 12 months"
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "No",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "155",
+    "currentExcess": "500",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "160",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList":"Extended",
+    "outpatient": "Full",
+    "excess": "£500"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£2000",
+    "outpatient": "Full",
+    "hospitalList": "Extended",
+    "dental": "Dental 20",
+    "cancer": "Full",
+    "guidedCare": "No",
+    "excludeApplicant": "Primary"
+  },
+  "gmcDmcNumber": "1234567",
+  "applicationForm": {
+    "completeApplicationOnline": "Yes",
+    "signatureDateOnApplication": ""
+  },
+  "completedApplicationFormFile": [],
+  "disclosureNote": {
+    "beingCoveredCancer": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "1 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/12/2021",
+        "noteDateOfSymptomsEnded": "20/11/2022",
+        "noteTreatment": "1 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Likely to recur",
+        "noteNumberOfConsults": "1"
+      }
+    ],
+    "hadHeartOrCirculatory": [
+    ],
+    "hadArthriticConditionsOrJointReplacements": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "3 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/03/2021",
+        "noteDateOfSymptomsEnded": "14/12/2022",
+        "noteTreatment": "3 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Controlled",
+        "noteNumberOfConsults": "3"
+      }
+    ],
+    "haveAnyInvestigationsTreatment": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "4 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/07/2022",
+        "noteDateOfSymptomsEnded": "30/03/2023",
+        "noteTreatment": "4 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Fully recovered",
+        "noteNumberOfConsults": "2"
+      }
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerFirstName": "Will",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "andy",
+    "payerDateOfBirth": "10/06/1980",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "will.mccoy@test.com",
+    "payerPostcode": "CF14 4PD"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Wendy Braun",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data.jpg","pmc_test_data_3.jpg"],
+  "thirdPartyPayerFormZip": ["third_party_payer_test_form.zip","third_party_payer_test_form_2.zip"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

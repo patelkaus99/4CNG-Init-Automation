@@ -1,0 +1,177 @@
+{
+  "postcode": "LL11 5EB",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Existing Client",
+      "genderAtBirth": "Female",
+      "title": "Major",
+      "phoneNumber": "07148056789",
+      "dateOfBirth": "05/02/1977",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123061788",
+      "home": "07121196787",
+      "work": "07107356786",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "6 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test note 1",
+      "medicalNotes": "test note 1"
+    }
+  },
+  "partner": {
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Capt",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "23/05/2014"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "6 years",
+        "claimsLast5Years": "2 claims",
+        "dateOfLastClaim": "Within 12 months"
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Moratorium",
+    "groupCompanyPolicy": "No",
+    "renewalDate": "Past",
+    "currentMonthlyCost": "180",
+    "currentExcess": "1000",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "80",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType":"",
+    "hospitalList": "Standard",
+    "outpatient":"Low",
+    "excess": "£500"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "nil",
+    "outpatient": "Standard",
+    "protectedNCD": "No",
+    "therapies": "Yes",
+    "travelCover": "Worldwide",
+    "mentalHealth": "Yes",
+    "dental": "Yes",
+    "excludeApplicant": "Primary"
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "Yes",
+    "signatureDateOnApplication": ""
+  },
+  "completedApplicationFormFile": [],
+  "disclosureNote": {
+    "hadTreatmentInHospitalOrConsultedSpecialist": [
+      {
+        "noteMember": "Dependant 1",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Dependant 1",
+        "noteDateOfIllnessBegan": "03/08/2023",
+        "notePresentStateOfHealth": "1 - test present state - Dependant 1"
+      }
+    ],
+    "haveAnyTreatmentConsultationPlanned": [
+      {
+        "noteMember": "Dependant 1",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Dependant 1",
+        "noteDateOfIllnessBegan": "23/06/2023",
+        "notePresentStateOfHealth": "2 - test present state - Dependant 1"
+      }
+    ]
+  },
+  "awaitingTerms": {
+    "underwritingStatus": "Request information",
+    "declineReason" : "",
+    "moreInfoRequired": "test information",
+    "exclusion": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Liana Adeline",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data_3.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

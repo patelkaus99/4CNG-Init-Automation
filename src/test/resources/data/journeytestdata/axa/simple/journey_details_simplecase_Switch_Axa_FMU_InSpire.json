@@ -1,0 +1,193 @@
+{
+  "postcode": "B77 4EB",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Male",
+      "title": "Hon",
+      "phoneNumber": "07109256789",
+      "dateOfBirth": "07/06/1971",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "",
+      "home": "",
+      "work": "",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Prof",
+      "occupation": "Other",
+      "dateOfBirth": "05/11/1979"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Br",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "18/09/2009"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Hon",
+        "child": "No",
+        "occupation": "Student (Full Time)",
+        "dateOfBirth": "20/04/1997"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "170",
+    "currentExcess": "1000",
+    "currentInsurerProvider": "Freedom",
+    "currentProduct": "Freedom Elite",
+    "currentProductVariant": "Freedom Elite (full out-patient)",
+    "currentHospitalList": "Freedom Elite"
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+  },
+  "editQuote": {
+  },
+  "disclosureNote": {
+    "hadTreatmentInHospitalOrConsultedSpecialist": [
+    ],
+    "haveAnyTreatmentConsultationPlanned": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Philip Gibson",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data.jpg"]
+}

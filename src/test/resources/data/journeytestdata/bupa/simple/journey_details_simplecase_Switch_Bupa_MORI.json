@@ -1,0 +1,198 @@
+{
+  "postcode": "CF40 2RQ",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Dame",
+      "phoneNumber": "07123508789",
+      "dateOfBirth": "03/10/1987",
+      "occupation": "Dental Assistant"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "",
+      "home": "",
+      "work": "",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "occupation": "Other",
+      "dateOfBirth": "24/01/1969"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Cdre",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Capt",
+        "child": "No",
+        "occupation": "Student (Full Time)",
+        "dateOfBirth": "15/12/2002"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Moratorium",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "180",
+    "currentExcess": "1000",
+    "currentInsurerProvider": "Freedom",
+    "currentProduct": "Freedom Elite",
+    "currentProductVariant": "Freedom Elite (full out-patient)",
+    "currentHospitalList": "Freedom Elite"
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+  },
+  "editQuote": {
+  },
+  "gmcDmcNumber": "1234567",
+  "disclosureNote": {
+    "beingCoveredCancer": [
+    ],
+    "hadHeartOrCirculatory": [
+    ],
+    "hadArthriticConditionsOrJointReplacements": [
+    ],
+    "haveAnyInvestigationsTreatment": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Julianna Blake",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data.jpg"],
+  "thirdPartyPayerFormZip": ["third_party_payer_test_form.zip"]
+}

@@ -1,0 +1,276 @@
+{
+  "postcode": "LS10 1SW",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "phoneNumber": "07123456789",
+      "dateOfBirth": "03/10/1987",
+      "occupation": "Medical Practitioner - GP"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "",
+      "home": "",
+      "work": "",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    },
+    "exeterQuestion": {
+      "smoke": "No",
+      "diabetes": "No",
+      "tumourOrCancer": "No",
+      "heartProblem": "No",
+      "strokeOrTIA": "No",
+      "circulationProblems": "No",
+      "surgeryBoneOrJoint": "No",
+      "hivHepatitisBOrC": "No",
+      "multipleSclerosisOrEpilepsy": "No",
+      "stomachIntestineLiverGallBladderOrBowel": "No",
+      "likeMentalHealthCover1": "No",
+      "migraines": "No",
+      "nervePainMuscleBoneOrJoint": "No",
+      "highBloodPressure": "No",
+      "kidneyBladderOrUrinary": "No",
+      "asthmaBronchitisOrRespiratoryProblems": "No",
+      "skinDisease": "No",
+      "eyesEarsNoseThroat": "No",
+      "hormonalProblems": "No",
+      "bloodDisorders": "No",
+      "hernia": "No",
+      "prostateConditionsOrGynaecologicalDisorder": "No",
+      "likeMentalHealthCover2": "No",
+      "anyMedicalConditionsReceiveTreatment": "No",
+      "beAdvisedToTakeMedicine": "No"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Lt Cdr",
+      "occupation": "Doctor - Retired",
+      "dateOfBirth": "15/09/1969"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    },
+    "exeterQuestion": {
+      "smoke": "No",
+      "diabetes": "No",
+      "tumourOrCancer": "No",
+      "heartProblem": "No",
+      "strokeOrTIA": "No",
+      "circulationProblems": "No",
+      "surgeryBoneOrJoint": "No",
+      "hivHepatitisBOrC": "No",
+      "multipleSclerosisOrEpilepsy": "No",
+      "stomachIntestineLiverGallBladderOrBowel": "No",
+      "likeMentalHealthCover1": "No",
+      "migraines": "No",
+      "nervePainMuscleBoneOrJoint": "No",
+      "highBloodPressure": "No",
+      "kidneyBladderOrUrinary": "No",
+      "asthmaBronchitisOrRespiratoryProblems": "No",
+      "skinDisease": "No",
+      "eyesEarsNoseThroat": "No",
+      "hormonalProblems": "No",
+      "bloodDisorders": "No",
+      "hernia": "No",
+      "prostateConditionsOrGynaecologicalDisorder": "No",
+      "likeMentalHealthCover2": "No",
+      "anyMedicalConditionsReceiveTreatment": "No",
+      "beAdvisedToTakeMedicine": "No"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Duke",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "diabetes": "No",
+        "tumourOrCancer": "No",
+        "heartProblem": "No",
+        "strokeOrTIA": "No",
+        "circulationProblems": "No",
+        "surgeryBoneOrJoint": "No",
+        "hivHepatitisBOrC": "No",
+        "multipleSclerosisOrEpilepsy": "No",
+        "stomachIntestineLiverGallBladderOrBowel": "No",
+        "likeMentalHealthCover1": "No",
+        "migraines": "No",
+        "nervePainMuscleBoneOrJoint": "No",
+        "highBloodPressure": "No",
+        "kidneyBladderOrUrinary": "No",
+        "asthmaBronchitisOrRespiratoryProblems": "No",
+        "skinDisease": "No",
+        "eyesEarsNoseThroat": "No",
+        "hormonalProblems": "No",
+        "bloodDisorders": "No",
+        "hernia": "No",
+        "prostateConditionsOrGynaecologicalDisorder": "No",
+        "likeMentalHealthCover2": "No",
+        "anyMedicalConditionsReceiveTreatment": "No",
+        "beAdvisedToTakeMedicine": "No"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Miss",
+        "child": "No",
+        "occupation": "Student (Full Time)",
+        "dateOfBirth": "15/07/2004"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "diabetes": "No",
+        "tumourOrCancer": "No",
+        "heartProblem": "No",
+        "strokeOrTIA": "No",
+        "circulationProblems": "No",
+        "surgeryBoneOrJoint": "No",
+        "hivHepatitisBOrC": "No",
+        "multipleSclerosisOrEpilepsy": "No",
+        "stomachIntestineLiverGallBladderOrBowel": "No",
+        "likeMentalHealthCover1": "No",
+        "migraines": "No",
+        "nervePainMuscleBoneOrJoint": "No",
+        "highBloodPressure": "No",
+        "kidneyBladderOrUrinary": "No",
+        "asthmaBronchitisOrRespiratoryProblems": "No",
+        "skinDisease": "No",
+        "eyesEarsNoseThroat": "No",
+        "hormonalProblems": "No",
+        "bloodDisorders": "No",
+        "hernia": "No",
+        "prostateConditionsOrGynaecologicalDisorder": "No",
+        "likeMentalHealthCover2": "No",
+        "anyMedicalConditionsReceiveTreatment": "No",
+        "beAdvisedToTakeMedicine": "No"
+      }
+    }
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+  },
+  "editQuote":{
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "Lindsay Joseph",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  }
+}

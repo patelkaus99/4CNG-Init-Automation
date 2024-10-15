@@ -1,0 +1,163 @@
+{
+  "postcode": "NP44 1QR",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "External",
+      "genderAtBirth": "Male",
+      "title": "Dr",
+      "phoneNumber": "07123456709",
+      "dateOfBirth": "15/09/1971",
+      "occupation": "Dental Assistant"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456788",
+      "home": "07123456787",
+      "work": "07123456786",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test note 1",
+      "medicalNotes": "test note 1"
+    }
+  },
+  "partner": {
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Capt",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "Yes",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle":"",
+    "underwritingType":"",
+    "hospitalList": "Extended",
+    "outpatient":"Full",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle":"",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£250",
+    "outpatient": "Full",
+    "protectedNCD": "No",
+    "therapies": "Yes",
+    "travelCover": "European",
+    "mentalHealth": "No",
+    "dental": "No",
+    "extendedCover": "Yes",
+    "guidedOption": "Yes",
+    "excludeApplicant": "Primary"
+  },
+  "disclosureNote": {
+    "hadConsultedWithSpecialist": [
+      {
+        "noteMember": "Dependant 1",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Dependant 1",
+        "noteDateOfIllnessBegan": "17/08/2022",
+        "noteDateOfIllnessEnded": "01/02/2023",
+        "notePresentStateOfHealth": "1 - test present state - Dependant 1"
+      }
+    ],
+    "hadSeenMedicalPractitioner": [
+      {
+        "noteMember": "Dependant 1",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Dependant 1",
+        "noteDateOfIllnessBegan": "03/03/2023",
+        "noteDateOfIllnessEnded": "01/06/2023",
+        "notePresentStateOfHealth": "2 - test present state - Dependant 1"
+      }
+    ],
+    "hadAnyMedicalConditionOrHealthProblem": [
+      {
+        "noteMember": "Dependant 1",
+        "noteIllnessTreatmentReceived": "3 - test illness treatment - Dependant 1",
+        "noteDateOfIllnessBegan": "03/06/2023",
+        "noteDateOfIllnessEnded": "05/07/2023",
+        "notePresentStateOfHealth": "3 - test present state - Dependant 1"
+      }
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Cedric Byron",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

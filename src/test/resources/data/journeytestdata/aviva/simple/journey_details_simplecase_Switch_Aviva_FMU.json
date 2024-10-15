@@ -1,0 +1,202 @@
+{
+  "postcode": "LA3 1EP",
+  "country": "England",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "External",
+      "genderAtBirth": "Male",
+      "title": "Prof",
+      "phoneNumber": "07119856789",
+      "dateOfBirth": "27/02/1977",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "",
+      "home": "",
+      "work": "",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Ms",
+      "occupation": "Doctor",
+      "dateOfBirth": "15/12/1979"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "",
+      "medicalNotes": ""
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Br",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2016"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Maj Gen",
+        "child": "No",
+        "occupation": "Student (Full Time)",
+        "dateOfBirth": "15/07/2003"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "5 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "",
+        "medicalNotes": ""
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "150",
+    "currentExcess": "200",
+    "currentInsurerProvider": "Freedom",
+    "currentProduct": "Freedom Elite",
+    "currentProductVariant": "Freedom Elite (full out-patient)",
+    "currentHospitalList": "Freedom Elite"
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+  },
+  "editQuote":{
+  },
+  "avivaPolicyLast12Months": {
+    "hadPolicyPastYear": "No",
+    "policyNumber": "",
+    "memberNumber": ""
+  },
+  "disclosureNote": {
+    "symptomsConsultationsTestsTreatments": [
+    ],
+    "treatmentsRelateToCancer": [
+    ],
+    "treatmentsRelateToHeartConditions": [
+    ],
+    "treatmentsRelateToMentalIllness": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Jakob Becker",
+    "accountNumber": "29823529",
+    "sortCode": "902127"
+  },
+  "pmcFile": ["pmc_test_data.jpg"]
+}

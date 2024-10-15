@@ -1,0 +1,82 @@
+{
+  "aviva": {
+    "healthierSolutions": {
+      "cancerCover": "Full",
+      "dentalCover": "None",
+      "therapiesCover": "None",
+      "psychiatricCover": "None",
+      "travelCover": "N/A",
+      "protectedNCD": "No",
+      "sixWeekOptions": "No",
+      "guidedCare": "No"
+    }
+  },
+  "axa": {
+    "inSpire": {
+      "cancerCover": "Full",
+      "dentalCover": "None",
+      "therapiesCover": "None",
+      "psychiatricCover": "None",
+      "travelCover": "No",
+      "protectedNCD": "No",
+      "sixWeekOptions": "N/A",
+      "guidedCare": "N/A"
+    },
+    "personalHealth": {
+      "cancerCover": "Full",
+      "dentalCover": "None",
+      "therapiesCover": "None",
+      "psychiatricCover": "None",
+      "travelCover": "No",
+      "protectedNCD": "No",
+      "sixWeekOptions": "N/A",
+      "guidedCare": "No"
+    },
+    "healthForYou": {
+      "cancerCover": "Full",
+      "dentalCover": "None",
+      "therapiesCover": "None",
+      "psychiatricCover": "None",
+      "travelCover": "No",
+      "protectedNCD": "No",
+      "sixWeekOptions": "N/A",
+      "guidedCare": "N/A"
+    }
+  },
+  "bupa": {
+    "bupaByYou":{
+      "cancerCover": "Full",
+      "dentalCover": "None",
+      "therapiesCover": "N/A",
+      "psychiatricCover": "N/A",
+      "travelCover": "N/A",
+      "protectedNCD": "N/A",
+      "sixWeekOptions": "N/A",
+      "guidedCare": "No"
+    }
+  },
+  "exeter": {
+    "healthPlus": {
+      "cancerCover": "Full",
+      "dentalCover": "N/A",
+      "therapiesCover": "None",
+      "psychiatricCover": "None",
+      "travelCover": "N/A",
+      "protectedNCD": "No",
+      "sixWeekOptions": "N/A",
+      "guidedCare": "N/A"
+    }
+  },
+  "vitality": {
+    "personalHealthCare": {
+      "cancerCover": "Advanced Cancer Cover",
+      "dentalCover": "None",
+      "therapiesCover": "None",
+      "psychiatricCover": "None",
+      "travelCover": "No",
+      "protectedNCD": "N/A",
+      "sixWeekOptions": "N/A",
+      "guidedCare": "N/A"
+    }
+  }
+}

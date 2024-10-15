@@ -1,0 +1,112 @@
+{
+  "postcode": "ML11 8SR",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Male",
+      "title": "Br",
+      "phoneNumber": "07123456789",
+      "dateOfBirth": "03/06/1985",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "Yes",
+      "cancer": "Not in the last three years",
+      "heartCondition": "Not in the last three years",
+      "prostate": "Not in the last three years",
+      "diabetes": "Not in the last three years",
+      "mentalHealth": "Not in the last three years",
+      "backPain": "Not in the last three years",
+      "arthritis": "Not in the last three years",
+      "admissionToHospital": "Not in the last three years",
+      "otherCondition": "Not in the last three years"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "occupation": "Dentist",
+      "dateOfBirth": "11/06/1976"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "125",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Extended",
+    "outpatient": "Low",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£500",
+    "excessType": "Excess per Claim",
+    "outpatient": "£1250",
+    "outpatientFullDiagnostics": "Yes",
+    "hospitalList": "Consultant Select",
+    "therapies": "Yes",
+    "mentalHealth": "Yes",
+    "dental": "Yes",
+    "worldwideTravel": "Yes",
+    "excludeApplicant": "Primary"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

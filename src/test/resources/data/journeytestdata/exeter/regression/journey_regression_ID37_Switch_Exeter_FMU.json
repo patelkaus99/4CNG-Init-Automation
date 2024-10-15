@@ -1,0 +1,193 @@
+{
+  "postcode": "LL65 2TT",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Male",
+      "title": "Pastor",
+      "phoneNumber": "07123401289",
+      "dateOfBirth": "07/09/1988",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07120056787",
+      "home": "07123996786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes",
+      "consultationsInvestigationsTreatment": "Yes",
+      "consultationsInvestigationsTreatmentNote": "2.1 Primary - Consultations, investigations or treatment planned in next 12 months note",
+      "consultationsInvestigationsSymptoms": "Yes",
+      "consultationsInvestigationsSymptomsNote": "2.2 Primary - Consultations, investigations, symptoms in last 12 months note",
+      "heartProblem": "Yes",
+      "heartProblemNote": "3.1 Primary - heart problem note",
+      "cancer": "Yes",
+      "cancerNote": "3.2 Primary - cancer note",
+      "strokeOrTIA": "Yes",
+      "strokeOrTIANote": "3.3 Primary - stroke or TIA note",
+      "mentalHealthCover": "Yes",
+      "anxietyDepressionStress": "Yes",
+      "anxietyDepressionStressNote": "3.4.1 Primary - anxiety, depression, stress note",
+      "jointReplacement": "Yes",
+      "jointReplacementNote": "3.5 Primary - joint replacement note",
+      "diabetes": "Yes",
+      "diabetesNote": "3.6 Primary - diabetes note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "occupation": "Doctor - Retired",
+      "dateOfBirth": "15/09/1989"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "2 claims",
+      "dateOfLastClaim": "Within 12 months"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes",
+      "consultationsInvestigationsTreatment": "Yes",
+      "consultationsInvestigationsTreatmentNote": "2.1 Partner - Consultations, investigations or treatment planned in next 12 months note",
+      "consultationsInvestigationsSymptoms": "Yes",
+      "consultationsInvestigationsSymptomsNote": "2.2 Partner - Consultations, investigations, symptoms in last 12 months note",
+      "heartProblem": "Yes",
+      "heartProblemNote": "3.1 Partner - heart problem note",
+      "cancer": "Yes",
+      "cancerNote": "3.2 Partner - cancer note",
+      "strokeOrTIA": "Yes",
+      "strokeOrTIANote": "3.3 Partner - stroke or TIA note",
+      "mentalHealthCover": "Yes",
+      "anxietyDepressionStress": "Yes",
+      "anxietyDepressionStressNote": "3.4.1 Partner - anxiety, depression, stress note",
+      "jointReplacement": "Yes",
+      "jointReplacementNote": "3.5 Partner - joint replacement note",
+      "diabetes": "Yes",
+      "diabetesNote": "3.6 Partner - diabetes note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "No",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "170",
+    "currentExcess": "200",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "160",
+  "startDate": "Past",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Extended",
+    "outpatient": "Full",
+    "excess": "£500"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£1000",
+    "outpatient": "£500",
+    "hospitalList": "Standard",
+    "unlimitedOutpatient": "Unlimited",
+    "therapies": "£1000",
+    "mentalHealth": "Yes",
+    "protectedNCD": "No",
+    "excludeApplicant": ""
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "Yes",
+    "signatureDateOnApplication": ""
+  },
+  "completedApplicationFormFile": [],
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Nash tech VN",
+    "payerFirstName": "Tom",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "fred",
+    "payerDateOfBirth": "10/06/1980",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07199456788",
+    "payerEmailAddress": "tom.mccoy@test.com",
+    "payerPostcode": "LL65 2TT"
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "Steven Gamble",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data_3.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

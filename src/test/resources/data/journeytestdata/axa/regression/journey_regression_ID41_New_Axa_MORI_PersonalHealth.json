@@ -1,0 +1,131 @@
+{
+  "postcode": "ML11 8SR",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Refer-a-friend",
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "phoneNumber": "07986941490",
+      "dateOfBirth": "03/10/1975",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07074852726",
+      "home": "07946359878",
+      "work": "07887579409",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "No",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Mrs",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/11/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "80",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle":"",
+    "underwritingType":"",
+    "hospitalList": "Guided Option",
+    "outpatient":"Full",
+    "excess": "Nil"
+  },
+  "editQuote":{
+    "underwritingStyle":"",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "nil",
+    "outpatient": "None",
+    "protectedNCD": "No",
+    "therapies": "Yes",
+    "travelCover": "European plus adventure sports",
+    "mentalHealth": "No",
+    "dental": "No",
+    "extendedCover": "No",
+    "guidedOption": "No",
+    "excludeApplicant": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Nashtech VN",
+    "payerFirstName": "Loyd",
+    "payerLastName": "Patty",
+    "payerMiddleNames": "pat",
+    "payerDateOfBirth": "11/12/1970",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07859323821",
+    "payerEmailAddress": "loyd.p@test.com",
+    "payerPostcode": "ML11 8SR"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Loyd Patty",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

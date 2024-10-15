@@ -1,0 +1,233 @@
+{
+  "postcode": "LL65 2TT",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Staff Referral",
+      "genderAtBirth": "Male",
+      "title": "Duke",
+      "phoneNumber": "07123401289",
+      "dateOfBirth": "07/12/1968",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07120056787",
+      "home": "07123996786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes",
+      "consultationsInvestigationsTreatment": "Yes",
+      "consultationsInvestigationsTreatmentNote": "2.1 Primary - Consultations, investigations or treatment planned in next 12 months note",
+      "consultationsInvestigationsSymptoms": "Yes",
+      "consultationsInvestigationsSymptomsNote": "2.2 Primary - Consultations, investigations, symptoms in last 12 months note",
+      "heartProblem": "Yes",
+      "heartProblemNote": "3.1 Primary - heart problem note",
+      "cancer": "Yes",
+      "cancerNote": "3.2 Primary - cancer note",
+      "strokeOrTIA": "Yes",
+      "strokeOrTIANote": "3.3 Primary - stroke or TIA note",
+      "mentalHealthCover": "Yes",
+      "anxietyDepressionStress": "Yes",
+      "anxietyDepressionStressNote": "3.4.1 Primary - anxiety, depression, stress note",
+      "jointReplacement": "Yes",
+      "jointReplacementNote": "3.5 Primary - joint replacement note",
+      "diabetes": "Yes",
+      "diabetesNote": "3.6 Primary - diabetes note"
+    }
+  },
+  "partner": {
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Br",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "24/12/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "6 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "consultationsInvestigationsTreatment": "No",
+        "consultationsInvestigationsSymptoms": "No",
+        "heartProblem": "No",
+        "cancer": "No",
+        "strokeOrTIA": "No",
+        "mentalHealthCover": "Yes",
+        "anxietyDepressionStress": "Yes",
+        "anxietyDepressionStressNote": "mental health cover note",
+        "jointReplacement": "No",
+        "diabetes": "No"
+      }
+    },
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Miss",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "13/07/2015"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+        "yearsCovered": "3 years",
+        "claimsLast5Years": "None",
+        "dateOfLastClaim": ""
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "consultationsInvestigationsTreatment": "No",
+        "consultationsInvestigationsSymptoms": "No",
+        "heartProblem": "No",
+        "cancer": "No",
+        "strokeOrTIA": "No",
+        "mentalHealthCover": "Yes",
+        "anxietyDepressionStress": "Yes",
+        "anxietyDepressionStressNote": "mental health cover note",
+        "jointReplacement": "No",
+        "diabetes": "No"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "No",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "190",
+    "currentExcess": "1000",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Past",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Extended",
+    "outpatient": "Full",
+    "excess": "£500"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£3000",
+    "outpatient": "Full",
+    "hospitalList": "Standard",
+    "unlimitedOutpatient": "Unlimited",
+    "therapies": "Unlimited",
+    "mentalHealth": "Yes",
+    "protectedNCD": "No",
+    "excludeApplicant": ""
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "No",
+    "signatureDateOnApplication": "Current"
+  },
+  "completedApplicationFormFile": ["completed_application_form_test_data_1.pdf", "completed_application_form_test_data_2.pdf"],
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerCompany": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "Steven Gamble",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data_3.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

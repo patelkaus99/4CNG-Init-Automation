@@ -1,0 +1,261 @@
+{
+  "postcode": "NP10 0AA",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Staff Referral",
+      "genderAtBirth": "Male",
+      "title": "Cdr",
+      "phoneNumber": "07123456000",
+      "dateOfBirth": "14/12/1973",
+      "occupation": "Doctor"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456787",
+      "home": "07123456786",
+      "work": "07123456785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "firstName": "Lily",
+      "middleName": "sam",
+      "lastName": "Brenda",
+      "emailAddress": "lily.brenda@test.com",
+      "occupation": "Doctor",
+      "dateOfBirth": "15/10/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Female",
+        "title": "Cdr",
+        "firstName": "Jenna",
+        "middleName": "rin",
+        "lastName": "Lee",
+        "emailAddress": "",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "28/01/2012"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "Yes",
+        "mentalIllness": "No"
+      },
+      "claimHistory": {
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      }
+    }
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "160",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList":"Extended",
+    "outpatient": "Full",
+    "excess":"£5000"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "zero",
+    "outpatient": "Limited",
+    "hospitalList": "Extended & Central London",
+    "dental": "No",
+    "cancer": "No",
+    "guidedCare": "No",
+    "excludeApplicant": "Primary"
+  },
+  "gmcDmcNumber": "1234567",
+  "disclosureNote": {
+    "heartConditions": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "1 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "15/06/2023",
+        "noteTreatment": "1 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Likely to recur",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "glandularDisorders": [
+      {
+        "noteMember": "Dependant 1",
+        "noteMedicalProblem": "2 - test medical problem - Dependant 1",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "15/06/2023",
+        "noteTreatment": "2 - test treatment - Dependant 1",
+        "noteCurrentStateOfCondition": "Ongoing",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "breathingOrRespiratoryDisorders": [
+    ],
+    "earsNoseThroatOrEye": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "4 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/06/2022",
+        "noteDateOfSymptomsEnded": "20/03/2023",
+        "noteTreatment": "4 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Fully recovered",
+        "noteNumberOfConsults": "1"
+      },
+      {
+        "noteMember": "Dependant 1",
+        "noteMedicalProblem": "4 - test medical problem - Dependant 1",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "30/05/2023",
+        "noteTreatment": "4 - test treatment - Dependant 1",
+        "noteCurrentStateOfCondition": "Controlled",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "stomachIntestinesLiverGallbladder": [
+    ],
+    "cancerTumours": [
+    ],
+    "skinProblems": [
+    ],
+    "brainOrNervousSystemDisorders": [
+    ],
+    "muscleOrSkeletalProblems": [
+    ],
+    "urinaryProblems": [
+    ],
+    "bloodDisorders": [
+      {
+        "noteMember": "Dependant 1",
+        "noteMedicalProblem": "11 - test medical problem - Dependant 1",
+        "noteDateOfSymptomsBegan": "01/07/2022",
+        "noteDateOfSymptomsEnded": "30/01/2023",
+        "noteTreatment": "11 - test treatment - Dependant 1",
+        "noteCurrentStateOfCondition": "Ongoing",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "reproductiveSystem": [
+    ],
+    "dentalProblems": [
+    ],
+    "allergies": [
+    ],
+    "psychologicalDisorders": [
+    ],
+    "undiagnosedSymptoms": [
+    ],
+    "takingAnyMedicines": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "17 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "23/07/2020",
+        "noteDateOfSymptomsEnded": "15/05/2023",
+        "noteTreatment": "17 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Controlled",
+        "noteNumberOfConsults": "3"
+      }
+    ],
+    "beCoveredHealthProblems": [
+    ],
+    "historyOfJointReplacementsHeartConditionsStrokes": [
+    ],
+    "otherHealthProblemsNotBeenPrompted": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "Yes",
+    "payerAccountType": "",
+    "payerFirstName": "",
+    "payerLastName": "",
+    "payerMiddleNames": "",
+    "payerDateOfBirth": "",
+    "payerGenderAtBirth": "",
+    "payerTitle": "",
+    "payerPhoneNumber": "",
+    "payerEmailAddress": "",
+    "payerPostcode": ""
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "William Rivera",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "thirdPartyPayerFormZip": [],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

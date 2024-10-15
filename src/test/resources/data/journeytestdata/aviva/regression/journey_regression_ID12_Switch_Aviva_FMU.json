@@ -1,0 +1,209 @@
+{
+  "postcode": "TR27 5AB",
+  "country":  "Wales",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Female",
+      "title": "Duchess",
+      "phoneNumber": "07123376789",
+      "dateOfBirth": "16/05/1980",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07122606787",
+      "home": "07123719786",
+      "work": "07162256785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Mr",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/05/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "5 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": "Within 3 years"
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+    "underwritingType": "FMU",
+    "groupCompanyPolicy": "No",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "175",
+    "currentExcess": "1000",
+    "currentInsurerProvider": "WPA",
+    "currentProduct": "Classic",
+    "currentProductVariant": "Classic (Classic)",
+    "currentHospitalList": "WPA Hospital List"
+  },
+  "affordableMonthlyBudget": "145",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Guided Option",
+    "outpatient": "Full",
+    "excess": "£5000"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Monthly",
+    "excess": "£200",
+    "outpatient": "Full",
+    "hospitalList": "Expert Select",
+    "dental": "None",
+    "psychiatric":  "No",
+    "protectedNCD": "Yes",
+    "gpReferredServices": "None",
+    "sixWeekOption": "Yes",
+    "excludeApplicant": ""
+  },
+  "avivaPolicyLast12Months": {
+    "hadPolicyPastYear": "No",
+    "policyNumber": "",
+    "memberNumber": ""
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "Yes",
+    "signatureDateOnApplication": ""
+  },
+  "completedApplicationFormFile": [],
+  "disclosureNote": {
+    "symptomsConsultationsTestsTreatments": [
+      {
+        "noteMember": "Primary",
+        "noteCondition": "1 - test condition - Primary",
+        "noteDateOfConsultation": "01/07/2021",
+        "noteDateOfLastSymptom": "20/06/2022",
+        "noteTreatmentReceived": "1 - test treatment received - Primary",
+        "noteCurrentStateOfHealth": "1 - test current state of health - Primary",
+        "noteForeseeableTreatment": "No"
+      },
+      {
+        "noteMember": "Partner",
+        "noteCondition": "1 - test condition - Partner",
+        "noteDateOfConsultation": "01/07/2020",
+        "noteDateOfLastSymptom": "15/01/2023",
+        "noteTreatmentReceived": "1 - test treatment received - Partner",
+        "noteCurrentStateOfHealth": "1 - test current state of health - Partner",
+        "noteForeseeableTreatment": "No"
+      }
+    ],
+    "treatmentsRelateToCancer": [
+      {
+        "noteMember": "Partner",
+        "noteCondition": "2 - test condition - Partner",
+        "noteDateOfConsultation": "01/01/2022",
+        "noteDateOfLastSymptom": "30/04/2023",
+        "noteTreatmentReceived": "2 - test treatment received - Partner",
+        "noteCurrentStateOfHealth": "2 - test current state of health - Partner",
+        "noteForeseeableTreatment": "No"
+      }
+    ],
+    "treatmentsRelateToHeartConditions": [
+      {
+        "noteMember": "Primary",
+        "noteCondition": "3 - test condition - Primary",
+        "noteDateOfConsultation": "20/09/2021",
+        "noteDateOfLastSymptom": "15/07/2022",
+        "noteTreatmentReceived": "3 - test treatment received - Primary",
+        "noteCurrentStateOfHealth": "3 - test current state of health - Primary",
+        "noteForeseeableTreatment": "No"
+      }
+    ],
+    "treatmentsRelateToMentalIllness": [
+    ]
+  },
+  "awaitingTerms": {
+    "underwritingStatus": "Accept",
+    "declineReason" : "",
+    "moreInfoRequired": "",
+    "exclusion": ""
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Joint",
+    "payerCompany": "",
+    "payerFirstName": "Oliver",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "joa",
+    "payerDateOfBirth": "12/04/1973",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123353788",
+    "payerEmailAddress": "oliver.mccoy@test.com",
+    "payerPostcode": "RG30 4UY"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Isabella Russell",
+    "accountNumber": "29823529",
+    "sortCode": "902127"
+  },
+  "pmcFile": ["pmc_test_data_3.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Accept",
+    "declineReason": ""
+  }
+}

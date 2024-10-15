@@ -1,0 +1,37 @@
+[
+  {
+    "parentSlug": "system-admin",
+    "email": "system.admin@usaycompare.com",
+    "password": "Secret123!"
+  },
+
+  {
+    "parentSlug": "organisation-1",
+    "email": "orgadmin1@test.com",
+    "password": "Secret123!"
+  },
+
+  {
+    "parentSlug": "organisation-2",
+    "email": "orgadmin2@test.com",
+    "password": "Secret123!"
+  },
+
+  {
+    "parentSlug": "organisation-3",
+    "email": "orgadmin3@test.com",
+    "password": "Secret123!"
+  },
+
+  {
+    "parentSlug": "network-1",
+    "email": "networkadmin1@test.com",
+    "password": "Secret123!"
+  },
+
+  {
+    "parentSlug": "network-2",
+    "email": "networkadmin2@test.com",
+    "password": "Secret123!"
+  }
+]

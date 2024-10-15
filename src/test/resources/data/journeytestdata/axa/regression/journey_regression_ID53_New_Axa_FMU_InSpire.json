@@ -1,0 +1,165 @@
+{
+  "postcode": "CF10 2HD",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "External",
+      "genderAtBirth": "Female",
+      "title": "Major",
+      "phoneNumber": "07123456789",
+      "dateOfBirth": "30/05/1970",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123456788",
+      "home": "07123456787",
+      "work": "07123456786",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test note 1",
+      "medicalNotes": "test note 1"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Male",
+      "title": "Dr",
+      "occupation": "Doctor",
+      "dateOfBirth": "23/07/1972"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+  },
+  "affordableMonthlyBudget": "125",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType":"",
+    "hospitalList": "Extended",
+    "outpatient":"Low",
+    "excess": "£250"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£500",
+    "outpatient": "None",
+    "protectedNCD": "No",
+    "therapies": "Yes",
+    "travelCover": "Worldwide",
+    "mentalHealth": "Yes",
+    "dental": "Yes",
+    "excludeApplicant": ""
+  },
+  "disclosureNote": {
+    "hadConsultedWithSpecialist": [
+      {
+        "noteMember": "Partner",
+        "noteIllnessTreatmentReceived": "1 - test illness treatment - Partner",
+        "noteDateOfIllnessBegan": "19/07/2021",
+        "noteDateOfIllnessEnded": "01/12/2022",
+        "notePresentStateOfHealth": "1 - test present state - Partner"
+      }
+    ],
+    "hadSeenMedicalPractitioner": [
+      {
+        "noteMember": "Primary",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Primary",
+        "noteDateOfIllnessBegan": "03/06/2023",
+        "noteDateOfIllnessEnded": "12/07/2023",
+        "notePresentStateOfHealth": "2 - test present state - Primary"
+      },
+      {
+        "noteMember": "Partner",
+        "noteIllnessTreatmentReceived": "2 - test illness treatment - Partner",
+        "noteDateOfIllnessBegan": "07/03/2023",
+        "noteDateOfIllnessEnded": "14/05/2023",
+        "notePresentStateOfHealth": "2 - test present state - Partner"
+      }
+    ],
+    "hadAnyMedicalConditionOrHealthProblem": [
+      {
+        "noteMember": "Primary",
+        "noteIllnessTreatmentReceived": "3 - test illness treatment - Primary",
+        "noteDateOfIllnessBegan": "03/06/2023",
+        "noteDateOfIllnessEnded": "12/07/2023",
+        "notePresentStateOfHealth": "3 - test present state - Primary"
+      }
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Company",
+    "payerCompany": "Test company",
+    "payerFirstName": "Will",
+    "payerLastName": "Johnson",
+    "payerMiddleNames": "kin",
+    "payerDateOfBirth": "18/03/1972",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "will.johnson@test.com",
+    "payerPostcode": "KA6 6DJ"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Tommy Joanie",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "Test decline reason"
+  }
+}

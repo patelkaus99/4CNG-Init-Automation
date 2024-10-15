@@ -1,0 +1,50 @@
+[
+  {
+    "fullProviderAndProductName": "Aviva - Healthier Solutions",
+    "providerNameAPI": "AVIVA",
+    "productNameAPI": "HEALTHIERSOLUTIONS",
+    "agencyCode": "4C0043"
+  },
+  {
+    "fullProviderAndProductName": "Bupa - Bupa By You",
+    "providerNameAPI": "BUPA",
+    "productNameAPI": "BUPABYYOU",
+    "agencyCode": "213456"
+  },
+  {
+    "fullProviderAndProductName": "Bupa - Fundamental",
+    "providerNameAPI": "BUPA",
+    "productNameAPI": "FUNDAMENTALS",
+    "agencyCode": "213456"
+  },
+  {
+    "fullProviderAndProductName": "AXA Health - Personal Health",
+    "providerNameAPI": "AXA",
+    "productNameAPI": "PERSONALHEALTH",
+    "agencyCode": "FT134"
+  },
+  {
+    "fullProviderAndProductName": "AXA Health - inSpire",
+    "providerNameAPI": "AXA",
+    "productNameAPI": "INSPIRE",
+    "agencyCode": "FT134"
+  },
+  {
+    "fullProviderAndProductName": "AXA Health - health-on-line - Health for You",
+    "providerNameAPI": "AXA",
+    "productNameAPI": "HEALTHFORYOU",
+    "agencyCode": "FT134"
+  },
+  {
+    "fullProviderAndProductName": "The Exeter - Health+",
+    "providerNameAPI": "EXETER",
+    "productNameAPI": "HEALTHPLUS",
+    "agencyCode": "14632552"
+  },
+  {
+    "fullProviderAndProductName": "VitalityHealth - Personal Health Care",
+    "providerNameAPI": "VITALITYHEALTH",
+    "productNameAPI": "PERSONALHEALTHCARE",
+    "agencyCode": "ABC123"
+  }
+]

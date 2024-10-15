@@ -1,0 +1,229 @@
+{
+  "postcode": "G74 1LW",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Internal",
+      "genderAtBirth": "Male",
+      "title": "Pastor",
+      "phoneNumber": "07124986789",
+      "dateOfBirth": "07/09/1988",
+      "occupation": "Other"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07172016787",
+      "home": "07166556786",
+      "work": "07142056785",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "None",
+      "dateOfLastClaim": ""
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "Yes",
+      "consultationsInvestigationsSymptoms": "No",
+      "consultationsInvestigationsTreatment": "Yes",
+      "consultationsInvestigationsTreatmentNote": "2.1 Primary - Consultations, investigations or treatment planned in next 12 months note",
+      "heartProblem": "Yes",
+      "heartProblemNote": "3.1 Primary - heart problem note",
+      "cancer": "Yes",
+      "cancerNote": "3.2 Primary - cancer note",
+      "strokeOrTIA": "Yes",
+      "strokeOrTIANote": "3.3 Primary - stroke or TIA note",
+      "mentalHealthCover": "Yes",
+      "anxietyDepressionStress": "Yes",
+      "anxietyDepressionStressNote": "3.4.1 Primary - anxiety, depression, stress note",
+      "jointReplacement": "Yes",
+      "jointReplacementNote": "3.5 Primary - joint replacement note",
+      "diabetes": "Yes",
+      "diabetesNote": "3.6 Primary - diabetes note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Lady",
+      "occupation": "Doctor - Retired",
+      "dateOfBirth": "15/09/1989"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "Yes"
+    },
+    "axaQuestions": {
+      "heartCondition": "Yes",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "Yes",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "10 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 3 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    },
+    "exeterQuestion": {
+      "smoke": "yes",
+      "consultationsInvestigationsTreatment": "No",
+      "consultationsInvestigationsSymptoms": "No",
+      "heartProblem": "Yes",
+      "heartProblemNote": "heart problem note",
+      "cancer": "No",
+      "strokeOrTIA": "No",
+      "mentalHealthCover": "No",
+      "jointReplacement": "No",
+      "diabetes": "Yes",
+      "diabetesNote": "diabetes note"
+    }
+  },
+  "dependant": [
+    {
+      "dependantDetails": {
+        "genderAtBirth": "Male",
+        "title": "Br",
+        "child": "Yes",
+        "occupation": "",
+        "dateOfBirth": "11/06/2008"
+      },
+      "otherQuestions": {
+        "ukResident": "Yes",
+        "gpRegister": "Yes",
+        "visaApplication": "No",
+        "tobaccoProduct": "No"
+      },
+      "axaQuestions": {
+        "heartCondition": "No",
+        "stroke": "No",
+        "cancer": "No",
+        "diabetes": "No",
+        "mentalIllness": "Yes"
+      },
+      "claimHistory": {
+        "yearsCovered": "8 years",
+        "claimsLast5Years": "2 claims",
+        "dateOfLastClaim": "Within 12 months"
+      },
+      "medicalNote": {
+        "medicalCondition": "test data medical Condition",
+        "medicalNotes": "test data medical note"
+      },
+      "exeterQuestion": {
+        "smoke": "No",
+        "consultationsInvestigationsTreatment": "No",
+        "consultationsInvestigationsSymptoms": "No",
+        "heartProblem": "No",
+        "cancer": "No",
+        "strokeOrTIA": "No",
+        "mentalHealthCover": "Yes",
+        "anxietyDepressionStress": "Yes",
+        "anxietyDepressionStressNote": "mental health cover note",
+        "jointReplacement": "No",
+        "diabetes": "No"
+      }
+    }
+  ],
+  "currentPolicy": {
+    "underwritingType": "Moratorium",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Future",
+    "currentMonthlyCost": "120",
+    "currentExcess": "500",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "100",
+  "startDate": "Future",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList": "Extended",
+    "outpatient": "Full",
+    "excess": "Nil"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£3000",
+    "outpatient": "Full",
+    "hospitalList": "Standard",
+    "unlimitedOutpatient": "Unlimited",
+    "therapies": "Unlimited",
+    "mentalHealth": "Yes",
+    "protectedNCD": "No",
+    "excludeApplicant": ""
+  },
+  "applicationForm": {
+    "completeApplicationOnline": "Yes",
+    "signatureDateOnApplication": ""
+  },
+  "completedApplicationFormFile": [],
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Joint",
+    "payerCompany": "",
+    "payerFirstName": "Andy",
+    "payerLastName": "McCoy",
+    "payerMiddleNames": "fred",
+    "payerDateOfBirth": "10/06/1980",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123654798",
+    "payerEmailAddress": "andy.mccoy@test.com",
+    "payerPostcode": "G74 1LW"
+  },
+  "directDebitGuaranteeDetail": {
+    "declarationAgreedBy": "Anna Johnson",
+    "declarationAgreeDate": "Current",
+    "preferredPaymentDay": "15",
+    "nameOnAccount": "Ethan Ivory",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "pmcFile": ["pmc_test_data.jpg","pmc_test_data_2.png"],
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "test decline reason"
+  }
+}

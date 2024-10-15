@@ -1,0 +1,235 @@
+{
+  "postcode": "CF10 2HD",
+  "primary": {
+    "primaryDetails": {
+      "leadType": "PMI",
+      "leadSource": "Existing Client",
+      "genderAtBirth": "Male",
+      "title": "Major",
+      "phoneNumber": "07129756007",
+      "dateOfBirth": "14/08/1983",
+      "occupation": "Medical Practitioner - GP"
+    },
+    "otherPhoneNumbers": {
+      "mobile": "07123909587",
+      "home": "07123370286",
+      "work": "07123490625",
+      "reception": "",
+      "other": ""
+    },
+    "otherQuestions": {
+      "ukResident": "Yes",
+      "gpRegister": "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No",
+      "sportParticipating": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "No",
+      "diabetes": "No",
+      "mentalIllness": "No"
+    },
+    "vitalityQuestions": {
+      "anyoneBeInsuredLast3Years": "No",
+      "cancer": "",
+      "heartCondition": "",
+      "prostate": "",
+      "diabetes": "",
+      "mentalHealth": "",
+      "backPain": "",
+      "arthritis": "",
+      "admissionToHospital": "",
+      "otherCondition": ""
+    },
+    "claimHistory": {
+      "yearsCovered": "7 years",
+      "claimsLast5Years": "1 claim",
+      "dateOfLastClaim": "Within 2 years"
+    },
+    "medicalNote": {
+      "medicalCondition":    "test data medical Condition",
+      "medicalNotes":        "test data medical note"
+    }
+  },
+  "partner": {
+    "partnerDetails": {
+      "genderAtBirth": "Female",
+      "title": "Dame",
+      "firstName": "Anna",
+      "middleName": "sam",
+      "lastName": "Brenda",
+      "emailAddress": "anna.brenda@test.com",
+      "occupation": "Doctor",
+      "dateOfBirth": "11/03/1982"
+    },
+    "otherQuestions": {
+      "ukResident":  "Yes",
+      "gpRegister":  "Yes",
+      "visaApplication": "No",
+      "tobaccoProduct": "No"
+    },
+    "axaQuestions": {
+      "heartCondition": "No",
+      "stroke": "No",
+      "cancer": "Yes",
+      "diabetes": "No",
+      "mentalIllness":"No"
+    },
+    "claimHistory": {
+      "yearsCovered": "8 years",
+      "claimsLast5Years": "2 claims",
+      "dateOfLastClaim": "Within 12 months"
+    },
+    "medicalNote": {
+      "medicalCondition": "test data medical Condition",
+      "medicalNotes": "test data medical note"
+    }
+  },
+  "dependant": [
+  ],
+  "currentPolicy": {
+    "underwritingType": "Don't know",
+    "groupCompanyPolicy": "Yes",
+    "renewalDate": "Past",
+    "currentMonthlyCost": "180",
+    "currentExcess": "2000",
+    "currentInsurerProvider": "Other",
+    "currentProduct": "",
+    "currentProductVariant": "",
+    "currentHospitalList": ""
+  },
+  "affordableMonthlyBudget": "160",
+  "startDate": "Current",
+  "configureQuotes":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "hospitalList":"Extended",
+    "outpatient": "Zero",
+    "excess":"Nil"
+  },
+  "editQuote":{
+    "underwritingStyle": "",
+    "underwritingType": "",
+    "paymentFrequency": "Annually",
+    "excess": "£2000",
+    "outpatient": "£750",
+    "hospitalList": "Extended",
+    "dental": "Dental 20",
+    "cancer": "Full",
+    "guidedCare": "No",
+    "excludeApplicant": "Primary"
+  },
+  "gmcDmcNumber": "1234567",
+  "disclosureNote": {
+    "heartConditions": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "1 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "15/06/2023",
+        "noteTreatment": "1 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Recurrent",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "glandularDisorders": [
+    ],
+    "breathingOrRespiratoryDisorders": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "3 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/02/2022",
+        "noteDateOfSymptomsEnded": "30/05/2023",
+        "noteTreatment": "3 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Fully recovered",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "earsNoseThroatOrEye": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "4 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "01/06/2020",
+        "noteDateOfSymptomsEnded": "20/12/2022",
+        "noteTreatment": "4 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Ongoing",
+        "noteNumberOfConsults": "1"
+      }
+    ],
+    "stomachIntestinesLiverGallbladder": [
+    ],
+    "cancerTumours": [
+    ],
+    "skinProblems": [
+    ],
+    "brainOrNervousSystemDisorders": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "8 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "26/10/2022",
+        "noteDateOfSymptomsEnded": "18/04/2023",
+        "noteTreatment": "8 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Likely to recur",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "muscleOrSkeletalProblems": [
+    ],
+    "urinaryProblems": [
+    ],
+    "bloodDisorders": [
+    ],
+    "reproductiveSystem": [
+    ],
+    "dentalProblems": [
+      {
+        "noteMember": "Partner",
+        "noteMedicalProblem": "13 - test medical problem - Partner",
+        "noteDateOfSymptomsBegan": "13/09/2022",
+        "noteDateOfSymptomsEnded": "25/03/2023",
+        "noteTreatment": "13 - test treatment - Partner",
+        "noteCurrentStateOfCondition": "Recurrent",
+        "noteNumberOfConsults": "2"
+      }
+    ],
+    "allergies": [
+    ],
+    "psychologicalDisorders": [
+    ],
+    "undiagnosedSymptoms": [
+    ],
+    "takingAnyMedicines": [
+    ],
+    "beCoveredHealthProblems": [
+    ],
+    "historyOfJointReplacementsHeartConditionsStrokes": [
+    ],
+    "otherHealthProblemsNotBeenPrompted": [
+    ]
+  },
+  "paymentDetail": {
+    "personalAccount": "No",
+    "payerAccountType": "Sole",
+    "payerFirstName": "Andy",
+    "payerLastName": "Harris",
+    "payerMiddleNames": "fred",
+    "payerDateOfBirth": "10/06/1980",
+    "payerGenderAtBirth": "Male",
+    "payerTitle": "Mr",
+    "payerPhoneNumber": "07123456788",
+    "payerEmailAddress": "andy.h@test.com",
+    "payerPostcode": "BB9 8TG"
+  },
+  "directDebitGuaranteeDetail": {
+    "nameOnAccount": "Daniel Vance",
+    "accountNumber": "70872490",
+    "sortCode": "404784"
+  },
+  "thirdPartyPayerFormZip": [],
+  "acceptOrRejectPolicy": {
+    "status": "Decline",
+    "declineReason": "test decline reason"
+  }
+}
