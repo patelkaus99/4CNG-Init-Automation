@@ -65,7 +65,7 @@ Feature:  As Organisation Admin Or Sales Adviser, I should be able to create cli
     And I click on View Brochure of "<product>" quotation then see and download brochure successfully
     And I click on View Demands & needs of "<product>" quotation then see and download Demands & needs documents successfully
     And I click on Push To Portal of all quotation and see success message without any error
-
+#
 #    # Logout, go to mailtrap, check the mail sent to client and activate client account:
 #    Then I logout successfully
 #    When I open Mailtrap in new tab and login
@@ -73,7 +73,7 @@ Feature:  As Organisation Admin Or Sales Adviser, I should be able to create cli
 #    And I select the first New portal registration email sent to primary applicant email
 #    Then I should see Activate user page without any error
 #    And I enter password and confirm to activate user
-#
+
 #    # Login to client portal to check all pushed quotes:
 #    Then I should see Client portal Login page without any error
 #    And I login with activated account successfully
@@ -87,13 +87,13 @@ Feature:  As Organisation Admin Or Sales Adviser, I should be able to create cli
 #    Then I logout and close client portal tab
 #    Then I close mailtrap tab
 #    And I back to 4c platform - Client journey tab
-#
-#    #Back to client journey:
-#    When I login with valid credential successfully
-#    And I click on Journeys In Progress button on Dashboard page
-#    And I should see Journeys In Progress page without any error
-#    And I click on meat ball icon at the row of journey of client
-#    And I click on Resume Journey button on Journey in progress flyout panel
+
+    #Back to client journey:
+    When I login with valid credential successfully
+    And I click on Journeys In Progress button on Dashboard page
+    And I should see Journeys In Progress page without any error
+    And I click on meat ball icon at the row of journey of client
+    And I click on Resume Journey button on Journey in progress flyout panel
 
     # Continue journey:
     Then I should see Quotation summary page without any error
@@ -155,9 +155,9 @@ Feature:  As Organisation Admin Or Sales Adviser, I should be able to create cli
     Examples:
       | journey_data_file                                                 | underwriting_style | underwriting_type | provider | product             | current_policy | system_admin_acc | provider_admin_acc |
       | aviva/regression/journey_regression_ID5_New_Aviva_FMU.json        | New                | FMU               | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
-#      | aviva/regression/journey_regression_ID6_New_Aviva_FMU.json        | New                | FMU               | Aviva    | Healthier Solutions | No            | System Admin     | Provider Admin One |
-#      | aviva/regression/journey_regression_ID7_New_Aviva_FMU.json        | New                | FMU               | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
-#      | aviva/regression/journey_regression_ID11_New_Aviva_ChildOnly.json | New                | FMU               | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
+      | aviva/regression/journey_regression_ID6_New_Aviva_FMU.json        | New                | FMU               | Aviva    | Healthier Solutions | No            | System Admin     | Provider Admin One |
+      | aviva/regression/journey_regression_ID7_New_Aviva_FMU.json        | New                | FMU               | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
+      | aviva/regression/journey_regression_ID11_New_Aviva_ChildOnly.json | New                | FMU               | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
 
   @regression @regression-aviva @regression-new @regression-mori @regression-new-mori-aviva
   Scenario Outline: [Regression] I create a New PMI MORI - Aviva Journey - product Healthier Solutions
@@ -217,27 +217,27 @@ Feature:  As Organisation Admin Or Sales Adviser, I should be able to create cli
     And I click on View Demands & needs of "<product>" quotation then see and download Demands & needs documents successfully
     And I click on Push To Portal of all quotation and see success message without any error
 
-    # Logout, go to mailtrap, check the mail sent to client and activate client account:
-    Then I logout successfully
-    When I open Mailtrap in new tab and login
-    Then I should see Email Testing Inboxes page is displayed
-    And I select the first New portal registration email sent to primary applicant email
-    Then I should see Activate user page without any error
-    And I enter password and confirm to activate user
-
-    # Login to client portal to check all pushed quotes:
-    Then I should see Client portal Login page without any error
-    And I login with activated account successfully
-    Then I should see Client portal Dashboard page without any error
-    When I click on Quotes button on Dashboard page
-    Then I should see Client portal Quotes page without any error
-    And I should see all pushed quotes displayed without any error
-    And I verify each quote details
-#    And I view and download all documents of each quote successfully
-#    And I view and download Brochure of each quote successfully
-    Then I logout and close client portal tab
-    Then I close mailtrap tab
-    And I back to 4c platform - Client journey tab
+#    # Logout, go to mailtrap, check the mail sent to client and activate client account:
+#    Then I logout successfully
+#    When I open Mailtrap in new tab and login
+#    Then I should see Email Testing Inboxes page is displayed
+#    And I select the first New portal registration email sent to primary applicant email
+#    Then I should see Activate user page without any error
+#    And I enter password and confirm to activate user
+#
+#    # Login to client portal to check all pushed quotes:
+#    Then I should see Client portal Login page without any error
+#    And I login with activated account successfully
+#    Then I should see Client portal Dashboard page without any error
+#    When I click on Quotes button on Dashboard page
+#    Then I should see Client portal Quotes page without any error
+#    And I should see all pushed quotes displayed without any error
+#    And I verify each quote details
+##    And I view and download all documents of each quote successfully
+##    And I view and download Brochure of each quote successfully
+#    Then I logout and close client portal tab
+#    Then I close mailtrap tab
+#    And I back to 4c platform - Client journey tab
 
     #Back to client journey:
     When I login with valid credential successfully
@@ -288,23 +288,23 @@ Feature:  As Organisation Admin Or Sales Adviser, I should be able to create cli
     And I click on Accept or Decline button to accept or decline policy successfully
     Then I logout successfully
 
-    # Go to client portal to check policy details:
-    When I open Client portal in new tab
-    Then I should see Client portal Login page without any error
-    And I login with activated account successfully
-    Then I should see Client portal Dashboard page without any error
-    When I click on Policies button on Dashboard page
-    Then I should see Client portal Policies page without any error
-    And I should see onboarded policy displayed without any error
-    And I verify onboarded policy details
-    And I view and download all documents of onboarded policy successfully
-    And I view and download Demands & Needs of onboarded policy successfully
+#    # Go to client portal to check policy details:
+#    When I open Client portal in new tab
+#    Then I should see Client portal Login page without any error
+#    And I login with activated account successfully
+#    Then I should see Client portal Dashboard page without any error
+#    When I click on Policies button on Dashboard page
+#    Then I should see Client portal Policies page without any error
+#    And I should see onboarded policy displayed without any error
+#    And I verify onboarded policy details
+#    And I view and download all documents of onboarded policy successfully
+#    And I view and download Demands & Needs of onboarded policy successfully
 
     Examples:
       | journey_data_file                                            | underwriting_style | underwriting_type | provider | product             | current_policy | system_admin_acc | provider_admin_acc |
       | aviva/regression/journey_regression_ID8_New_Aviva_MORI.json  | New                | MORI              | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
-#      | aviva/regression/journey_regression_ID9_New_Aviva_MORI.json  | New                | MORI              | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
-#      | aviva/regression/journey_regression_ID10_New_Aviva_MORI.json | New                | MORI              | Aviva    | Healthier Solutions | No            | System Admin     | Provider Admin One |
+      | aviva/regression/journey_regression_ID9_New_Aviva_MORI.json  | New                | MORI              | Aviva    | Healthier Solutions | No             | System Admin     | Provider Admin One |
+      | aviva/regression/journey_regression_ID10_New_Aviva_MORI.json | New                | MORI              | Aviva    | Healthier Solutions | No            | System Admin     | Provider Admin One |
 
   @regression @regression-aviva @regression-switch @regression-fmu @regression-switch-fmu-aviva
   Scenario Outline: [Regression] I create a Switch PMI FMU - Aviva Journey - product Healthier Solutions

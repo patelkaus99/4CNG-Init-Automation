@@ -1,4 +1,4 @@
- @smoke-client-journey
+  @smoke-client-journey
 Feature:  As Organisation Admin Or Sales Adviser, I should be able to create client journey
 
   Background:

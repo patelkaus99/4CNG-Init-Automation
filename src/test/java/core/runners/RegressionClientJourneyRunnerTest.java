@@ -15,7 +15,7 @@ import org.testng.annotations.Test;
         },
         glue = {"core"},
         features = "src/test/resources/features",
-        tags = "@regression-aviva")
+        tags = "@regression")
 
 
 public class RegressionClientJourneyRunnerTest extends AbstractTestNGCucumberTests {
